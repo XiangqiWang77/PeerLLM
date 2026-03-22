@@ -1,0 +1,1602 @@
+[
+    {
+        "task_id": "mmlu_pro_48",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nFind the Q value for the disintegration _60Nd^144 \\ding{217} _2He^4 + _58Ce^140 .\n\nOptions:\n(A) 1.00 eV\n(B) 1.50 eV\n(C) 1.60 eV\n(D) 3.25 eV\n(E) 1.20 eV\n(F) 2.30 eV\n(G) 1.79 eV\n(H) 0.95 eV\n(I) 2.01 eV\n(J) 2.75 eV\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_44",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To begin with, whatever is both an ingredient of Immense Mascara and an ingredient of I Adore You is an ingredient of Crawford's Wine or an ingredient of Bioglitz Color 9N.moreover, being an ingredient of lip2cheek is necessary for being an ingredient of Bioglitz Color 9N. Finally, everything that is an ingredient of Crawford's Wine is an ingredient of lip2cheek, too. Therefore, whatever is an ingredient of Immense Mascara and an ingredient of I Adore You is also an ingredient of lip2cheek.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_31",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nOn Thursday morning, two plainclothes police officers were shot to death while trying to arrest a bank robber who had just robbed a bank. Following the killings, the police issued an \"all-points-bulletin\" for the arrest of a 40-year-old Caucasian male (height, 6 feet; weight, 150-155 pounds), who had been seen near the location of the bank robbery. On Friday, a security guard at a local department store was walking down Main Street when he noticed a tall, African American man who fit the bank robbery suspect's description in age, height, and weight. The security guard approached the person (and believing him to be the bank robbery suspect), pulled a gun and arrested him. The security guard held the man in custody until the police arrived a short time later. The police officer informed the security guard that he had arrested the wrong person. The man had told the security guard that he was not the man who had committed the bank robbery and shot the police officers. The man was humiliated by the false arrest. If the man asserts a claim for assault against the security guard, he will\n\nOptions:\n(A) not succeed, because the man did not suffer any injury from the security guard's act.\n(B) succeed, if the man can prove the security guard had no reason to suspect him\n(C) succeed, if the security guard's mistaken belief was unreasonable.\n(D) not succeed, because the security guard was performing his duty\n(E) succeed, if the man saw the security guard pointing the gun at him.\n(F) succeed, if the security guard used excessive force during the arrest\n(G) succeed, if the man experienced emotional trauma as a result of the false arrest\n(H) not succeed, because the security guard did not intend to injure the man.\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_11",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nHume's attack on natural law is founded on his argument that:\n\nOptions:\n(A) We cannot objectively know what is morally right or wrong.\n(B) Natural law is backward-looking.\n(C) There is no such thing as a social contract.\n(D) Natural law fails to protect the state against attacks.\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_98",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nThe moment of a couple is M = \\texttheta^2 + 2\\texttheta ft-lb., where \\texttheta is measuredin radians. If the couple rotates a shaft 60°, what workdoes it do?\n\nOptions:\n(A) 1.68 ft-lb\n(B) 1.55 ft-lb\n(C) 1.58 ft-lb\n(D) 1.48 ft-lb\n(E) 1.28 ft-lb\n(F) 1.50 ft-lb\n(G) 1.75 ft-lb\n(H) 1.38 ft-lb\n(I) 1.20 ft-lb\n(J) 2.00 ft-lb\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_65",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: First premise: It is not the case that Propylene oxide is an ingredient of Nobility. Second premise: It is false that Propylene oxide is an ingredient of Cover Pink, Core. Third premise: Every ingredient of Charged Up Cherry is neither an ingredient of Cover Pink, Core nor an ingredient of Nobility. It follows that propylene oxide is not an ingredient of Charged Up Cherry.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_83",
+        "source": "mmlu_pro",
+        "category": "health",
+        "question": "Subject: health\nThe woman who conducted a longitudinal study on herself and found increased retrieval difficulty as she got older was named\n\nOptions:\n(A) Watson\n(B) Smith\n(C) Pavlov\n(D) Whitebear\n(E) Johnson\n(F) Clark\n(G) Freud\n(H) Skinner\n(I) Ebbinghaus\n(J) Blackbird\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_19",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First of all, everyone who is a close friend of Glenna is a close friend of Tamara, too. Next, whoever is neither a half-sister of Deborah nor a workmate of Nila is a close friend of Glenna. Hence, whoever is none of this: a half-sister of Deborah or workmate of Nila, is a close friend of Tamara.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_62",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Consumer research aims at understanding whether users of some products also tend to consume other ones, or not. The following argument seeks to clarify some such relations: To begin with, some regular consumer of AXE shampoo is not an occasional purchaser of Sexy Hair shampoo. Moreover, everyone who is a regular user of Nubian Heritage soap is an occasional purchaser of Sexy Hair shampoo, too. From this follows: Somebody is a regular consumer of AXE shampoo and not a regular user of Nubian Heritage soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_66",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Titanium oxide an ingredient of my washing power? Which chemicals does my perfume contain? It is really difficult to keep track of all chemicals one is regularly exposed to. The following argument seeks to clarify some such relations: First, it is not the case that Coffee bean extract is an ingredient of Go 365 Shampoo. Second, everything that is an ingredient of Chickadee is an ingredient of Go 365 Shampoo, too. So, necessarily, it is not the case that Coffee bean extract is an ingredient of Chickadee.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_86",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Consumer research aims at understanding whether users of some products also tend to consume other ones, or not. The following argument seeks to clarify some such relations: To start with, every rare consumer of Pre De Provence soap is a frequent consumer of Sexy Hair shampoo. Now, being a rare consumer of Camay soap is necessary for being a rare consumer of Pre De Provence soap. Moreover, not every infrequent user of Organix Hair shampoo is both a frequent consumer of Sexy Hair shampoo and a rare consumer of Camay soap. So, necessarily, somebody is an infrequent user of Organix Hair shampoo and not a rare consumer of Pre De Provence soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_1",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, being a cousin of Chris is sufficient for not being a son of Kermit. We may conclude that whoever is not a son of Kermit is a cousin of Chris.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_49",
+        "source": "mmlu_pro",
+        "category": "biology",
+        "question": "Subject: biology\nAn animal has adipoidnumber of 8. During meiosis, how many chromatids are present a)inthe tetrad stage? b) In latetelophaseof the first meiotic division? c) In metaphase of the second meiotic division?\n\nOptions:\n(A) a) 8 chromatids, b) 16 chromatids, c) 8 chromatids\n(B) a) 4 chromatids, b) 8 chromatids, c) 16 chromatids\n(C) a) 16 chromatids, b) 16 chromatids, c) 8 chromatids\n(D) a) 32 chromatids, b) 16 chromatids, c) 8 chromatids\n(E) a) 16 chromatids, b) 8 chromatids, c) 4 chromatids\n(F) a) 16 chromatids, b) 8 chromatids, c) 8 chromatids\n(G) a) 16 chromatids, b) 4 chromatids, c) 16 chromatids\n(H) a) 12 chromatids, b) 6 chromatids, c) 12 chromatids\n(I) a) 8 chromatids, b) 4 chromatids, c) 16 chromatids\n(J) a) 8 chromatids, b) 8 chromatids, c) 4 chromatids\n\nResponse with the correct letter only.",
+        "answer": "F",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_74",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Titanium oxide an ingredient of my washing power? Which chemicals does my perfume contain? It is really difficult to keep track of all chemicals one is regularly exposed to. The following argument seeks to clarify some such relations: Every ingredient of Hawaiian Punch is not an ingredient of Ice Queen Anyone? or not an ingredient of Exfoliating Balm. Everything that is an ingredient of Black Shadow is an ingredient of Hawaiian Punch, too. In consequence, every ingredient of Black Shadow is an ingredient of Exfoliating Balm and an ingredient of Ice Queen Anyone?.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_63",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nWhat is the resistance of a piece ofnichromewire 225 centimeters long with a cross-sectional area of 0.015 square centimeter?\n\nOptions:\n(A) 15 ohms\n(B) 1.5 ohms\n(C) 2.25 ohms\n(D) 50 ohms\n(E) 0.15 ohms\n(F) 225 ohms\n(G) 0.225 ohms\n(H) 0.015 ohms\n(I) 150 ohms\n(J) 100 ohms\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_54",
+        "source": "mmlu_pro",
+        "category": "chemistry",
+        "question": "Subject: chemistry\nThemolalfreezing point constant for a certain liquid is 0.500°C. 26.4 g of a solute dissolved in 250 g of this liquid yields a solution which has a freezing point 0.125° below that of the pure liquid. Calculate the molecular weight of this solute.\n\nOptions:\n(A) 422.4 g\n(B) 600 g\n(C) 150 g\n(D) 475 g\n(E) 300 g\n(F) 200 g\n(G) 550 g\n(H) 350 g\n(I) 250 g\n(J) 500 g\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_11",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, being a rare consumer of Nubian Heritage soap is necessary for being an owner of a Lever soap. Second, being an infrequent user of American Crew shampoo is sufficient for being a rare consumer of Nubian Heritage soap. In consequence, every infrequent user of American Crew shampoo is an owner of a Lever soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_5",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First premise: No son of Alexander who is an ancestor of Ahmed is a great-grandfather of Ronny. It follows that no great-grandfather of Ronny is an ancestor of Ahmed or a son of Alexander.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_92",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First premise: Nobody is neither an occasional purchaser of Yardley London soap nor an occasional purchaser of Paul Mitchell soap. Second premise: No owner of a Aveeno shampoo who is an infrequent user of Zest soap is an occasional purchaser of Paul Mitchell soap. So, necessarily, whoever is an owner of a Aveeno shampoo and an infrequent user of Zest soap is also an occasional purchaser of Yardley London soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_84",
+        "source": "mmlu_pro",
+        "category": "chemistry",
+        "question": "Subject: chemistry\nThe mean ionic activity coefficient of an electrolyte in a dilute solution is given approximately by ln \\gamma_\\pm = - A\\surd(m) where m is the molality and A is a constant. Using the Gibbs-Duhem equation find the activity coefficient \\gamma_1 of the solvent in this dilute solution in terms of A, m, and constants characteristic of the solvent and solute. Ob-serve that ln X_1 = ln [(n_1) / (n_1 + mv)] = ln [(1) / {(1 + mv) / n_1}] \\approx - [(mv) / (n_1)] where v is the number of ions in the formula (for example v = 2 for NaCl) and n_1 is the number of moles of solvent in 1000 g of solvent. All quantities except \\gamma_1 , the un-known, can thus be expressed in terms of the variable m.\n\nOptions:\n(A) \\gamma_1 = e[{(Av^2) / (3n_1)} m^3/2]\n(B) \\gamma_1 = e[{(Av^2) / (2n_1)} m^3/2]\n(C) \\gamma_1 = e[{(Av) / (3n_1)} m^3/2]\n(D) \\gamma_1 = e[{(Av) / (3n_1^2)} m^3/2]\n(E) \\gamma_1 = [{(Av) / (3n_1)} m^3/2]\n(F) \\gamma_1 = [{(Av^2) / (3n_1)} m^3/2]\n(G) \\gamma_1 = [{(A) / (n_1v)} m^3/2]\n(H) \\gamma_1 = e[{(A) / (2n_1v^2)} m^3/2]\n(I) \\gamma_1 = e[{(A) / (3n_1v)} m^3/2]\n(J) \\gamma_1 = [{(Av) / (2n_1)} m^3/2]\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_99",
+        "source": "mmlu_pro",
+        "category": "chemistry",
+        "question": "Subject: chemistry\nWhich of the following does not contain oxygen?\n\nOptions:\n(A) An alcohol\n(B) An ether\n(C) An amide\n(D) An aldehyde\n(E) An alkane\n(F) A ketone\n(G) An ester\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_46",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nTwo conductors of the same length and material but of different cross-sectional area are connected (a) in series, and (b) in parallel. When a potential differ-ence is applied across the combinations, in which conductor will the heating be greater in each case?\n\nOptions:\n(A) No heating occurs in either conductor in both series and parallel connections.\n(B) Heating depends on the material's resistivity rather than the cross-sectional area or type of connection.\n(C) Greater in the conductor with the larger cross-sectional area when in series; greater in the conductor with the smaller cross-sectional area when in parallel.\n(D) The heating is the same in both conductors regardless of cross-sectional area\n(E) The heating is directly proportional to the cross-sectional area in series, but not affected in parallel.\n(F) Greater in the conductor with the larger cross-sectional area regardless of connection\n(G) Greater in the conductor with the smaller cross-sectional area regardless of connection\n(H) Heating is inversely proportional to the cross-sectional area regardless of the type of connection.\n(I) Greater in the conductor with the smaller cross-sectional area when in parallel; greater in the conductor with the larger cross-sectional area when in series.\n(J) Greater in the conductor with the smaller cross-sectional area when in series; greater in the conductor with the larger cross-sectional area when in parallel.\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_57",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, being an ingredient of Eye Definer Twig is necessary for being an ingredient of FACIAL SCRUB. Now, not being an ingredient of NARS Pressed Powder is sufficient for not being an ingredient of Eye Definer Twig. Therefore, being an ingredient of NARS Pressed Powder is necessary for being an ingredient of FACIAL SCRUB.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_57",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nHow much angular momentum did Hurricane Florence have when it hit land?\n\nOptions:\n(A) L = 10^23 kg * m^2 / s\n(B) L = 10^19 kg * m^2 / s\n(C) L = 10^17 kg * m^2 / s\n(D) L = 10^25 kg * m^2 / s\n(E) L = 10^18 kg * m^2 / s\n(F) L = 10^22 kg * m^2 / s\n(G) L = 10^16 kg * m^2 / s\n(H) L = 10^21 kg * m^2 / s\n(I) L = 10^24 kg * m^2 / s\n(J) L = 10^20 kg * m^2 / s\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_84",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Titanium oxide an ingredient of my washing power? Which chemicals does my perfume contain? It is really difficult to keep track of all chemicals one is regularly exposed to. The following argument seeks to clarify some such relations: To start with, not being an ingredient of Pink Smoothie is sufficient for not being an ingredient of A.D LIPSTICK CHIC. Now, everything that is an ingredient of ILLUMINIZING POWDER is an ingredient of A.D LIPSTICK CHIC, too. All this entails that every ingredient of ILLUMINIZING POWDER is an ingredient of Pink Smoothie.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_4",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nAs more lamps are connected in parallel in a circuit, the current in the power source\n\nOptions:\n(A) remains the same\n(B) Not enough information to say\n(C) is not affected\n(D) triples\n(E) decreases\n(F) doubles\n(G) halves\n(H) increases\n(I) is dependent on the voltage of the power source\n(J) fluctuates randomly\n\nResponse with the correct letter only.",
+        "answer": "H",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_79",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nA lens is made of borate flint glass for which ѵ (the reciprocal of the dispersive power of the lens-medium) = 55.2. The focal length of the lens for sodium light is 30 inches. Find the distance between the red and blue images of the sun formed by the lens.\n\nOptions:\n(A) 0.54 inches\n(B) 0.38 inches\n(C) 0.42 inches\n(D) 0.60 inches\n(E) 0.65 inches\n(F) 0.72 inches\n(G) 0.69 inches\n(H) 0.83 inches\n(I) 0.47 inches\n(J) 0.50 inches\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_89",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, Justin is not an uncle of Roberto or not a workmate of Glenn. Now, every great-grandfather of Reyes is an uncle of Roberto and a workmate of Glenn. We may conclude: It is not the case that Justin is a great-grandfather of Reyes.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_91",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: First premise: Oliver is not an opponent to FC Vaduz. Second premise: Oliver is not a supporter of FC Viitorul. Third premise: Every supporter of SK Rapid Wien is neither a supporter of FC Viitorul nor an opponent to FC Vaduz. All this entails that it is false that Oliver is a supporter of SK Rapid Wien.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_27",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: Every schoolmate of Jeffery is a grandson of Todd. Whoever is schoolmate of Jeffery is at least one of these: a grandson of Todd, a brother of Kenneth or an uncle of Lavern. Every schoolmate of Jeffery is an uncle of Lavern. We may conclude: Everyone who is a schoolmate of Jeffery is a brother of Kenneth, too.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_58",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: First premise: Every opponent to AS Roma is a backer of Hertha BSC Berlin or a fan of AC Sparta Praha or not a fan of FCSB. Second premise: No fan of FCSB is an expert of FK Sūduva. Third premise: Every fan of AC Sparta Praha is an expert of FK Sūduva. Fourth premise: Being an expert of FK Sūduva is necessary for being a backer of Hertha BSC Berlin. Hence, being an expert of FK Sūduva is necessary for being an opponent to AS Roma.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_41",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Siri a stepsister of Mary? Is Susan related to Kate? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To start with, everyone who is a schoolmate of Mildred is a daughter of Jeanette, too. Now, being a daughter of Jeanette is sufficient for not being a cousin of Cristi. Therefore, no schoolmate of Mildred is a cousin of Cristi.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_17",
+        "source": "mmlu_pro",
+        "category": "philosophy",
+        "question": "Subject: philosophy\nThe version of utilitarianism that Brandt defends makes rightness a function of:\n\nOptions:\n(A) the amount of harm caused by an action.\n(B) whether or not one’s maxim can be universalized.\n(C) the moral character of the person performing the action.\n(D) the distribution of wealth in society.\n(E) the consequences of particular acts.\n(F) the intentions behind the action.\n(G) ideal rules.\n(H) the preferences of the individual.\n(I) the total amount of happiness in society.\n(J) the actual and recognized rules of society.\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_28",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: To begin with, being an ingredient of Aquablush is sufficient for being an ingredient of NARS Duo Eyeshadow. Moreover, whatever is neither an ingredient of Stop and Stare nor an ingredient of A.D LIPSTICK CHIC is an ingredient of Lash Tinsel Mascara or an ingredient of Aquablush.finally, everything that is an ingredient of Lash Tinsel Mascara is an ingredient of NARS Duo Eyeshadow, too. Therefore, whatever is not an ingredient of NARS Duo Eyeshadow is however an ingredient of Stop and Stare or an ingredient of A.D LIPSTICK CHIC.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_46",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, no half-sister of Nelda is a close friend of Terrie or a cousin of Amanda. Now, it is false that Gretchen is a close friend of Terrie. Moreover, it is false that Gretchen is a cousin of Amanda. We may conclude: It is not the case that Gretchen is a half-sister of Nelda.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_73",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nStrom acquired a 25% interest in Ace Partnership by contributing land having an adjusted basis of $16,000 and a fair market value of $50,000. The land was subject to a $24,000 mortgage, which was assumed by Ace. No other liabilities existed at the time of the contribution. What was Strom's basis in Ace?\n\nOptions:\n(A) $24,000\n(B) $40,000\n(C) $32,000\n(D) $50,000\n(E) $42,000\n(F) $26,000\n(G) $0\n(H) $36,000\n(I) $16,000\n(J) $22,000\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_42",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First premise: Every ingredient of Moisturizing Bar is neither an ingredient of 31 EYE COLOUR nor an ingredient of VITAMIN E BB CREAM. So, necessarily, whatever is none of this: an ingredient of VITAMIN E BB CREAM or ingredient of 31 EYE COLOUR, is an ingredient of Moisturizing Bar.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_76",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to grasp who is consuming which products. The following argument pertains to this question: First premise: Whoever is not a regular consumer of Pantene shampoo is not a rare consumer of South of France soap or not a rare consumer of Kiss My Face soap. Second premise: Being a rare consumer of South of France soap is necessary for not being a frequent consumer of Proactiv soap. Third premise: Nobody is neither a frequent consumer of Proactiv soap nor a rare consumer of Kiss My Face soap. So, necessarily, whoever is not a frequent consumer of Proactiv soap is a regular consumer of Pantene shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_39",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First premise: Being a nephew of Henry is necessary for being a brother of Edward. Second premise: Some ancestor of Carlos is a workmate of Efrain and a nephew of Henry. Third premise: Being a brother of Edward is sufficient for being a workmate of Efrain. Hence, somebody is an ancestor of Carlos and a brother of Edward.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_41",
+        "source": "mmlu_pro",
+        "category": "biology",
+        "question": "Subject: biology\nWhy is a moss plant restricted to a height of less thanabout 15 cm?\n\nOptions:\n(A) Moss plants are limited in height by the competitive shading of taller plants\n(B) Moss plants require direct sunlight, which limits their height\n(C) Moss plants are restricted to a height of less than 15 cm due to the inefficiency of the rhizoids in absorbing water and minerals, absence of True vascular and supporting tissues, and the reproductive process requiring a moist environment.\n(D) Moss plants are always preyed upon by insects\n(E) Moss plants have weak seed dispersal mechanisms limiting their height\n(F) Moss plants cannot photosynthesize effectively\n(G) Moss plants rely on water absorption through leaves, which limits their height\n(H) Moss plants have specialized leaves that restrict their growth\n(I) Moss plants have a rapid growth rate\n(J) Moss plants are genetically designed to be short\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_38",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First, being an ancestor of Christy is necessary for being a daughter of Denise. Second, not being a cousin of Maryann is sufficient for not being an ancestor of Christy. We may conclude that whoever is not a daughter of Denise is a cousin of Maryann.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_67",
+        "source": "mmlu_pro",
+        "category": "business",
+        "question": "Subject: business\nThe salesman for the Fabulous Footwear Co., receive a 1.5% commission on all sales. What would a salesman's income be for the month in which he sold $54,600 worth of shoes?\n\nOptions:\n(A) $820\n(B) $500\n(C) $730\n(D) $54,600\n(E) $2,190\n(F) $1,000\n(G) $273\n(H) $1,236\n(I) $819\n(J) $546\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_15",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: First of all, some backer of BSC Young Boys is a critic of Trabzonspor AŞ and an expert of Bayer 04 Leverkusen. Next, being an ex-fan of NK Maribor is sufficient for being a critic of Trabzonspor AŞ. Plus,being an expert of Bayer 04 Leverkusen is necessary for being an ex-fan of NK Maribor. So, necessarily, there is somebody who is a backer of BSC Young Boys and an ex-fan of NK Maribor.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_19",
+        "source": "mmlu_pro",
+        "category": "biology",
+        "question": "Subject: biology\nIt is observed that the chemical transmission occurring at a synapse is unidirectional that is, the neurotransmitter always travels from thepresynapticaxon to the post-synaptic dendrite . Explain why.\n\nOptions:\n(A) The neurotransmitter is present in the axonal end of a neuron only\n(B) Neurotransmitters can diffuse freely outside the synaptic cleft\n(C) Neurotransmitter travels in both directions\n(D) Neurotransmitter is present in the dendritic end only\n(E) The synaptic cleft prevents the movement of neurotransmitters\n(F) Neurotransmitter release is controlled by the post-synaptic neuron\n(G) Neurotransmitters are synthesized in the synaptic cleft\n(H) Neurotransmitter is not involved in this process\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_34",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: To begin with, if someone is not a follower of Feyenoord, then that person is not a backer of FC Augsburg or not a devotee of AS Monaco FC. Moreover, being a devotee of AS Monaco FC is necessary for not being a member of AC Milan. Finally, nobody is neither a member of AC Milan nor a backer of FC Augsburg. In consequence, nobody is neither a member of AC Milan nor a follower of Feyenoord.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_43",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: No member of ŠK Slovan Bratislava is a follower of OGC Nice. Whoever is a member of ŠK Slovan Bratislava is not a devotee of Royal Antwerp FC. Every member of ŠK Slovan Bratislava is a devotee of Royal Antwerp FC or a backer of FC Zenit or a follower of OGC Nice. Therefore, being a backer of FC Zenit is necessary for being a member of ŠK Slovan Bratislava.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_72",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To begin with, being a cousin of Lawrence is sufficient for being a schoolmate of Kenneth. Moreover, somebody is a close friend of Philip and not a schoolmate of Kenneth. All this entails that not every close friend of Philip is a cousin of Lawrence.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_52",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First premise: Whoever is an occasional purchaser of Suave shampoo is not a regular user of Ivory soap. We may conclude that being a regular user of Ivory soap is sufficient for not being an occasional purchaser of Suave shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_67",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: To begin with, nobody is neither an ancestor of Alvin nor a workmate of Tony. Moreover, whoever is a schoolmate of Keith is not an ancestor of Alvin. Therefore, everyone who is a schoolmate of Keith is a workmate of Tony, too.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_12",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nHow many ribs are there in the human body?\n\nOptions:\n(A) 42\n(B) 24\n(C) 18\n(D) 36\n(E) 40\n(F) 28\n(G) 22\n(H) 30\n(I) 20\n(J) 32\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_3",
+        "source": "mmlu_pro",
+        "category": "history",
+        "question": "Subject: history\nThis question refers to the following information.\nWhether the question be to continue or to discontinue the practice of sati, the decision is equally surrounded by an awful responsibility. To consent to the consignment year after year of hundreds of innocent victims to a cruel and untimely end, when the power exists of preventing it, is a predicament which no conscience can contemplate without horror. But, on the other hand, to put to hazard by a contrary course the very safety of the British Empire in India is an alternative which itself may be considered a still greater evil. When we had powerful neighbours and greater reason to doubt our own security, expediency might recommend a more cautious proceeding, but now that we are supreme my opinion is decidedly in favour of an open and general prohibition.\nWilliam Bentinck, Govenor-General of India, \"On the Suppression of Sati,\" 1829\nI have made it my study to examine the nature and character of the Indians [who trade with us], and however repugnant it may be to our feelings, I am convinced they must be ruled with a rod of iron, to bring and keep them in a proper state of subordination, and the most certain way to effect this is by letting them feel their dependence on [the foodstuffs and manufactured goods we sell them].\nGeorge Simpson, Head of Northern Department, Hudson's Bay Company, 1826\nThe first passage can be said to undermine which commonly held assumption about Western imperialism?\n\nOptions:\n(A) That European colonizers sometimes interfered with native religious practices\n(B) That European colonizers concerned themselves deeply with turning profits\n(C) That European colonizers were uniformly eager to force their cultural norms on native populations\n(D) That European colonizers often resorted to armed force to impose their will on imperial subjects\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_93",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First premise: Being a friend of Kilmarnock FC is sufficient for not being an admirer of The New Saints FC. Second premise: It is false that Maximo is an admirer of The New Saints FC. We may conclude that it is false that Maximo is a friend of Kilmarnock FC.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_37",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First, whoever is an uncle of Owen is not a nephew of Gene. Second, whoever is both a nephew of Ignacio and a brother of David is a schoolmate of Steve or an uncle of Owen.third, everyone who is a schoolmate of Steve is a nephew of Gene, too. We may conclude: Every brother of David who is a nephew of Ignacio is not a nephew of Gene.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_77",
+        "source": "mmlu_pro",
+        "category": "chemistry",
+        "question": "Subject: chemistry\nThe compound calciumcyanamide, CaCN_2, is prepared in con-siderable amounts for use as a solid fertilizer. The solid mixed with the water in the soil slowly adds ammonia and CaCO_3 to the soil. CaCN_2 + 3H_2O CaCO_3 + 2NH3 What weight of ammonia is produced as 200 kg of CaCN2 reacts?\n\nOptions:\n(A) 200 kg of ammonia\n(B) 85 kg of ammonia\n(C) 40 kg of ammonia\n(D) 150 kg of ammonia\n(E) 100 kg of ammonia\n(F) 120 kg of ammonia\n(G) 60 kg of ammonia\n(H) 170 kg of ammonia\n(I) 50 kg of ammonia\n(J) 95 kg of ammonia\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_39",
+        "source": "mmlu_pro",
+        "category": "biology",
+        "question": "Subject: biology\nWhat problems are posed in referring to the many forms of protozoans as belonging to one single animal phylum?\n\nOptions:\n(A) Consistent response to antibiotics across all protozoan forms\n(B) Inability to adapt to environmental conditions\n(C) Absence of common ancestral form\n(D) Extreme diversity, taxonomic organization, possession of certain plant-like features\n(E) Indistinct cellular structures among different protozoan groups\n(F) Homogenous ecological roles and functions\n(G) Uniformity in locomotion mechanisms\n(H) Presence of a single, unique reproductive method\n(I) Lack of genetic diversity\n(J) Similar morphological characteristics across all protozoans\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_87",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First of all, every owner of a Finesse shampoo is either a regular consumer of TIGI shampoo or a loyal buyer of Paul Mitchell soap, or both. Next, every rare consumer of Alterna Haircare shampoo is not a regular consumer of TIGI shampoo or not a loyal buyer of Paul Mitchell soap. We may conclude: Whoever is an owner of a Finesse shampoo is not a rare consumer of Alterna Haircare shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_78",
+        "source": "mmlu_pro",
+        "category": "business",
+        "question": "Subject: business\nWhat is the net cost of a $120 television set discounted at 30% and 20%?\n\nOptions:\n(A) $76.80\n(B) $70.40\n(C) $52.80\n(D) $50\n(E) $90\n(F) $96\n(G) $60\n(H) $84\n(I) $72\n(J) $67.20\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_71",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: William is a devotee of AC Milan. Every devotee of AC Milan and every expert of Yeni Malatyaspor is an ex-supporter of Fenerbahçe SK. In consequence, William is an ex-supporter of Fenerbahçe SK.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_35",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nS(n) is a statement about positive integers n such that whenever S(k) is true, S(k + 1) must also be true. Furthermore, there exists some positive integer n0 such that S(n0) is not true. Of the following, which is the strongest conclusion that can be drawn?\n\nOptions:\n(A) S(n) is not true for any n = n0\n(B) S(n) is not true for any n <= n0\n(C) S(n) is not true for any n > n0\n(D) S(n) is not true for any n < n0\n(E) S(n0 - 2) is not true.\n(F) S(n) is not true for any n >= n0\n(G) S(n) is not true for any n != n0\n(H) S(n0 + 2) is not true.\n(I) S(n0 - 1) is not true.\n(J) S(n0 + 1) is not true.\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_74",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nWhat is $\\lim _{r \\rightarrow \\infty} (\\int_0^{\\pi/2} x^r sin(x) dx)/(r\\int_0^{\\pi/2} x^r cos(x) dx)$?\n\nOptions:\n(A) 0.54321\n(B) 0.22222\n(C) 0.77777\n(D) 0.87654\n(E) 0.33333\n(F) 0.99999\n(G) 0.63662\n(H) 1.23456\n(I) 0.45678\n(J) 0.11111\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_24",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nA farmer owned a 40-acre tract of farmland located in a small southern town. The farmer leased the property and building thereon to a tenant for a term of seven years commencing on February 15, 2000 and terminating at 12:00 noon on February 15, 2007. The lease contained the following provision:\"Lessee covenants to pay the rent of $5,000 per month on the 15th day of each month and to keep the building situated upon said leased premises in as good repair as it was at the time of said lease until the expiration thereof. \" The lease also contained a provision giving the tenant the option to purchase 10 acres of the tract for $150,000 at the expiration of the lease term. Before the lease was executed, the farmer orally promised the tenant that he (the farmer) would have the 10-acre tract surveyed. During the last year of the lease, the tenant decided to exercise the option to purchase the 10 acres of the tract. Without the farmer's knowledge, the tenant began to build an irrigation ditch across the northern section of the property. When the tenant notified the farmer that he planned to exercise the option, the farmer refused to perform. The farmer also informed the tenant that he never had the 10-acre tract surveyed. If the tenant brings suit for specific performance, which of the following is the farmer's best defense?\n\nOptions:\n(A) The option agreement was unenforceable under the parol evidence rule.\n(B) The farmer's failure to survey the 10-acre tract excused him from further obligations under the contract.\n(C) The description of the property was too indefinite to permit the remedy sought.\n(D) The option was unenforceable because it lacked separate consideration.\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_88",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First, some classmate of Sherry is not both a half-sister of Peggy and a great-grandmother of Sophie. Second, being a schoolmate of Leonor is sufficient for being a half-sister of Peggy. Third, everyone who is a schoolmate of Leonor is a great-grandmother of Sophie, too. We may conclude that there is somebody who is a classmate of Sherry and not a schoolmate of Leonor.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_87",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\n An automobile with a mass of $1000 \\mathrm{~kg}$, including passengers, settles $1.0 \\mathrm{~cm}$ closer to the road for every additional $100 \\mathrm{~kg}$ of passengers. It is driven with a constant horizontal component of speed $20 \\mathrm{~km} / \\mathrm{h}$ over a washboard road with sinusoidal bumps. The amplitude and wavelength of the sine curve are $5.0 \\mathrm{~cm}$ and $20 \\mathrm{~cm}$, respectively. The distance between the front and back wheels is $2.4 \\mathrm{~m}$. Find the amplitude of oscillation of the automobile, assuming it moves vertically as an undamped driven harmonic oscillator. Neglect the mass of the wheels and springs and assume that the wheels are always in contact with the road.\n\n\nOptions:\n(A) -0.1 $ \\mathrm{~mm}$\n(B) -0.3 $\\mathrm{~mm}$\n(C) 0.05 $ \\mathrm{~mm}$\n(D) 0.25 $\\mathrm{~mm}$\n(E)  -0.16 $ \\mathrm{~mm}$\n(F) -0.25 $\\mathrm{~mm}$\n(G) 0.2 $ \\mathrm{~mm}$\n(H) 1.0 $\\mathrm{~mm}$\n(I) 0.1 $\\mathrm{~mm}$\n(J) -0.5 $\\mathrm{~mm}$\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_96",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First of all, being an ingredient of Gorgeous is necessary for not being an ingredient of Baked Eyeshadow. Next, something is not an ingredient of Gorgeous and, in addition, not an ingredient of Coverage Duo or not an ingredient of Deternined. Hence, there is something that is an ingredient of Baked Eyeshadow and not both an ingredient of Coverage Duo and an ingredient of Deternined.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_50",
+        "source": "mmlu_pro",
+        "category": "chemistry",
+        "question": "Subject: chemistry\nCalculate the energy needed to compress three carbon-carbon single bonds and stretch three carbon-carbon double bonds to the benzene bond length $1.397 Å$. Assume a harmonicoscillator potential-energy function for bond stretching and compression. Typical carboncarbon single- and double-bond lengths are 1.53 and $1.335 Å$; typical stretching force constants for carbon-carbon single and double bonds are 500 and $950 \\mathrm{~N} / \\mathrm{m}$.\n\nOptions:\n(A) 42 $\\mathrm{kcal} / \\mathrm{mol}$\n(B) 15 $\\mathrm{kcal} / \\mathrm{mol}$\n(C) 36 kcal/mol\n(D) 9 kcal/mol\n(E) 33 $\\mathrm{kcal} / \\mathrm{mol}$\n(F) 48 kcal/mol\n(G)  27 $\\mathrm{kcal} / \\mathrm{mol}$\n(H) 3 kcal/mol\n(I) 24 kcal/mol\n(J) 60 kcal/mol\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_90",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To begin with, being an ingredient of Lacquer Aquadelic is necessary for being an ingredient of Fashion Week Chic. Moreover, no ingredient of Most Wanted that is an ingredient of Juicy Kitten is an ingredient of Lacquer Aquadelic. From this follows: Whatever is neither an ingredient of Juicy Kitten nor an ingredient of Most Wanted is an ingredient of Fashion Week Chic.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_56",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, everyone who is a half-brother of Ronny or a classmate of Sal is not a son of Ronald. Second, it is false that Santo is a son of Ronald. So, necessarily, Santo is a half-brother of Ronny or a classmate of Sal.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_2",
+        "source": "mmlu_pro",
+        "category": "computer science",
+        "question": "Subject: computer science\nExplain briefly the background and applications of BASIC computer language.\n\nOptions:\n(A) BASIC was developed by Microsoft to enhance the Windows operating system.\n(B) BASIC was created by IBM as a language to program mainframe computers and has limited use today due to its complexity.\n(C) BASIC stands for \"Business Acquisition and System Integration Code\" and is used mainly in the corporate finance sector.\n(D) BASIC is an advanced programming language used mainly for developing complex scientific simulations and models.\n(E) BASIC is an acronym for \"Binary Algorithmic Scientific Instruction Code\" and is used primarily in data analysis.\n(F) BASIC was developed in the 1950s as a language for artificial intelligence research.\n(G) BASIC is a language developed at Dartmouth College in the 1960s to make the computer more accessible and easy to use. It is widely used in science, business, and engineering due to its simplicity and similarity to English and algebra.\n(H) BASIC was developed in the 1980s to simplify computer programming.\n(I) BASIC is a language developed in the late 1970s for the exclusive use in graphical user interface design.\n(J) BASIC is a language primarily used in the field of arts and literature.\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_8",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: First of all, not being an opponent to FC Utrecht is sufficient for not being an admirer of St Johnstone FC. All this entails that everyone who is an admirer of St Johnstone FC is an opponent to FC Utrecht, too.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_16",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, whoever is an expert of BSC Young Boys is not an ex-fan of Real Betis Balompié. Now, whoever is a friend of FC Dynamo Kyiv is not an expert of BSC Young Boys. Hence, no friend of FC Dynamo Kyiv is an ex-fan of Real Betis Balompié.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_90",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nA person who sustains major injuries that involve the destruction of the medulla oblongata will\n\nOptions:\n(A) have difficulty swallowing\n(B) be paralyzed\n(C) experience hearing loss\n(D) fall into a coma\n(E) lose their sense of smell\n(F) suffer severe speech impairment\n(G) suffer from memory loss\n(H) experience blindness\n(I) die\n(J) lose their sense of touch\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_25",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First premise: Nobody is neither a workmate of Calvin nor a schoolmate of Barton. We may conclude: Being a workmate of Calvin is necessary for not being a schoolmate of Barton.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_32",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nThe quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons\n\nOptions:\n(A) an average of 10 times, with an rms deviation of about 5\n(B) an average of 10 times, with an rms deviation of about 3\n(C) an average of 10 times, with an rms deviation of about 0.1\n(D) an average of 10 times, with an rms deviation of about 1\n(E) an average of 10 times, with an rms deviation of about 6\n(F) an average of 5 times, with an rms deviation of about 2\n(G) an average of 20 times, with an rms deviation of about 3\n(H) an average of 10 times, with an rms deviation of about 4\n(I) an average of 15 times, with an rms deviation of about 4\n(J) an average of 10 times, with an rms deviation of about 2\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_1",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\n\"A friend of yours says, “Every time I plan a vacation, there's always a crisis at home or work so that I can't go.\"\" Assuming that this is not really true, your friend's statement best illustrates which of the following?\"\n\nOptions:\n(A) illusory correlation\n(B) base rate fallacy\n(C) cognitive dissonance\n(D) anchoring bias\n(E) availability heuristic\n(F) fundamental attribution bias\n(G) hindsight bias\n(H) self-serving bias\n(I) psychological reactance\n(J) confirmation bias\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_52",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nWhich of the following must be done when universal screening data show that very few students are successfully meeting school competencies?\n\nOptions:\n(A) The school must invest in more modern educational technology.\n(B) Students who are not meeting competencies must be placed in lower grade levels.\n(C) Students must be given more time to develop competencies.\n(D) The school must hire more teachers to reduce class size.\n(E) Parents of students not meeting competencies must be contacted for meetings.\n(F) Students who are not meeting competencies must be given strategic or supplemental instruction.\n(G) Changes must be made in the delivery of the core program.\n(H) The school competencies standards must be lowered.\n(I) Students who are not meeting competencies must be evaluated for learning disabilities.\n(J) Increase the amount of homework for students who are not meeting competencies.\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_33",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To begin with, whatever is an ingredient of Vertica Rush and an ingredient of Liqua Versa Gel is not an ingredient of Eyeshadow Quad. It follows that every ingredient of Eyeshadow Quad is not an ingredient of Liqua Versa Gel or not an ingredient of Vertica Rush.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_14",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nHow many pairs of (a, b) can we substitute for a and b in 30a0b03 so that the resulting integer is divisible by 13?\n\nOptions:\n(A) 2\n(B) 8\n(C) 4\n(D) 9\n(E) 0\n(F) 5\n(G) 3\n(H) 7\n(I) 6\n(J) 1\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_43",
+        "source": "mmlu_pro",
+        "category": "biology",
+        "question": "Subject: biology\nThe teeth of different species of vertebrates are special-ized in a variety of ways and may be quite unlike those of man in number , structure, arrangement, and function. Give examples .\n\nOptions:\n(A) Snakes have thin, sharp teeth for capturing prey; carnivorous mammals like cats and dogs have pointed teeth for cutting and shearing; herbivorous animals like cows and horses have large, flat teeth for breaking up plant cell walls.\n(B) Fish have teeth adapted for chewing and grinding similar to humans\n(C) Only carnivorous animals have specialized teeth\n(D) Snakes have large, flat teeth for grinding food\n(E) Birds have well-developed teeth for tearing meat\n(F) Insectivorous mammals have large, flat teeth for grinding plants\n(G) Rodents have fangs for injecting venom into prey\n(H) All vertebrates have the same number of teeth\n(I) Amphibians have teeth specialized for filter-feeding like some whales\n(J) All vertebrates have similarly structured teeth\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_95",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Siri a stepsister of Mary? Is Susan related to Kate? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To start with, being a close friend of Catherine is necessary for not being a classmate of Leslie. Now, being a granddaughter of Courtney is necessary for not being a classmate of Leslie. Moreover, whoever is not a classmate of Mary is however a close friend of Catherine or a granddaughter of Courtney. In consequence, whoever is not a classmate of Leslie is a classmate of Mary.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_91",
+        "source": "mmlu_pro",
+        "category": "chemistry",
+        "question": "Subject: chemistry\n10.0 grams of urea, CO(NH_2)_2, is dissolved in 200 grams of water. What are the boiling and freezing points of the resulting solution?\n\nOptions:\n(A) Boiling point is 101.00°C, Freezing point is 1.55°C\n(B) Boiling point is 101.00°C, Freezing point is -2.00°C\n(C) Boiling point is 99.57°C, Freezing point is 1.55°C\n(D) Boiling point is 100.0°C, Freezing point is 0.0°C\n(E) Boiling point is 100.43°C, Freezing point is 1.55°C\n(F) Boiling point is 99.57°C, Freezing point is -1.55°C\n(G) Boiling point is 100.86°C, Freezing point is -3.10°C\n(H) Boiling point is 100.43°C, Freezing point is -1.55°C\n(I) Boiling point is 98.14°C, Freezing point is -2.00°C\n(J) Boiling point is 99.57°C, Freezing point is 0.00°C\n\nResponse with the correct letter only.",
+        "answer": "H",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_81",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: To begin with, every ex-fan of FC Bayern München is a follower of Rangers FC. Moreover, being a follower of Rangers FC is necessary for being a friend of Sporting Clube de Portugal. Finally, whoever is neither a member of FC Mariupol nor an expert of Stade Rennais FC is an ex-fan of FC Bayern München or a friend of Sporting Clube de Portugal.so, necessarily, not being a follower of Rangers FC is sufficient for being a member of FC Mariupol or not being an expert of Stade Rennais FC.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_64",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nAs of 2015, what percentage of the global population over 15 years old was literate?\n\nOptions:\n(A) 94%\n(B) 71%\n(C) 91%\n(D) 99%\n(E) 89%\n(F) 81%\n(G) 76%\n(H) 96%\n(I) 86%\n(J) 83%\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_80",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Siri a stepsister of Mary? Is Susan related to Kate? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: Whoever is not a workmate of Hilda is a stepsister of Heather. Every workmate of Hilda is either a stepsister of Heather or an aunt of Clara, or both. We may conclude: Being an aunt of Clara is necessary for being a workmate of Hilda.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_61",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: Every uncle of Harvey is not an ancestor of Adrian and not a nephew of Ward. In consequence, no nephew of Ward and no ancestor of Adrian is an uncle of Harvey.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_89",
+        "source": "mmlu_pro",
+        "category": "health",
+        "question": "Subject: health\nWhich of the following appears to remain relatively stable over the adult years?\n\nOptions:\n(A) Physical health\n(B) Athletic ability\n(C) Mental agility\n(D) Financial stability\n(E) Marital strain\n(F) Personal concerns\n(G) Eating habits\n(H) Job satisfaction\n(I) Sensory memories\n(J) Social status\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_7",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: Being an ingredient of Peach Paint is sufficient for being an ingredient of AUTOGRAPH EYELINER. Every ingredient of AUTOGRAPH EYELINER is an ingredient of Brow Filler Blonde or an ingredient of Calming Shampoo. From this follows: Every ingredient of Peach Paint is an ingredient of Calming Shampoo or an ingredient of Brow Filler Blonde.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_94",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nOver what time period are the economies anddiseconomies ofscale defined?\n\nOptions:\n(A) Business cycle\n(B) Short-term\n(C) Short-run\n(D) Very long run\n(E) Immediate run\n(F) Long-run\n(G) Indefinite run\n(H) Medium-run\n\nResponse with the correct letter only.",
+        "answer": "F",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_38",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\n(a) A 4-pole machine has lap winding with 36 winding elements. What are the back and front pitches of this winding, expressed in commutator bars? (b) A 4-pole machine has wave winding with 37 winding elements. What are the three pitches of this winding expressed in commutator bars?\n\nOptions:\n(A) Back pitch for lap winding is 12, front pitch is 13. Back pitch for wave winding is 7, front pitch is 6 or 7.\n(B) Back pitch for lap winding is 9, front pitch is 10. Back pitch for wave winding is 9, front pitch is 8 or 9.\n(C) Back pitch for lap winding is 8, front pitch is 9. Back pitch for wave winding is 10, front pitch is 11 or 12.\n(D) Back pitch for both windings is 8, front pitch is 9 or 10.\n(E) Back pitch for both windings is 9, front pitch is 11 or 12.\n(F) Back pitch for lap winding is 11, front pitch is 9. Back pitch for wave winding is 10, front pitch is 8 or 9.\n(G) Back pitch for lap winding is 7, front pitch is 6. Back pitch for wave winding is 11, front pitch is 12 or 13.\n(H) Back pitch for lap winding is 10, front pitch is 8. Back pitch for wave winding is 9, front pitch is 9 or 10.\n(I) Back pitch for lap winding is 10, front pitch is 11. Back pitch for wave winding is 8, front pitch is 7 or 8.\n(J) Back pitch for lap winding is 9, front pitch is 8. Back pitch for wave winding is 9, front pitch is 9 or 10.\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_85",
+        "source": "mmlu_pro",
+        "category": "health",
+        "question": "Subject: health\nA 37-year-old man comes to the physician because of nonradiating low back pain for 3 days. The pain began after he worked in his yard. He has not had any change in bowel movements or urination. He had one similar episode 3 years ago that resolved spontaneously. Vital signs are within normal limits. Examination of the back shows bilateral paravertebral muscle spasm. Range of motion is limited by pain. Straight-leg raising is negative. In addition to analgesia, which of the following is the most appropriate next step in management?\n\nOptions:\n(A) MRI of the spine\n(B) Chiropractic treatment\n(C) X-rays of the spine\n(D) Lumbar puncture\n(E) Surgical consultation\n(F) Steroid injections\n(G) Acupuncture\n(H) Regular activity\n(I) Bed rest\n\nResponse with the correct letter only.",
+        "answer": "H",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_0",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First of all, whoever is a schoolmate of Sondra is not a stepsister of Pricilla. In consequence, whoever is not a stepsister of Pricilla is a schoolmate of Sondra.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_15",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\nAnuninsulatedmetal wire is conducting 900 amps of electricity. The diameter of the wire is 0.50 in. and its thermal conductivity (k) is 10 Btu/hr-ft-°F. The resistance to the flow of electricity is 0.00015 ohms per ft. length. If the heat transfer coefficient at the surface is 6.0 Btu/hr-ft^2- °F and the ambient temperature is 65 °F, calculate the temperature at the center of the wire.\n\nOptions:\n(A) 580°F\n(B) 585°F\n(C) 600°F\n(D) 610°F\n(E) 605°F\n(F) 596°F\n(G) 595°F\n(H) 592.8°F\n(I) 590°F\n(J) 615°F\n\nResponse with the correct letter only.",
+        "answer": "F",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_47",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First of all, every close friend of Myra is neither a cousin of Sue nor a daughter of Tommy. We may conclude that no cousin of Sue and no daughter of Tommy is a close friend of Myra.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_22",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First of all, some uncle of Dominic is a schoolmate of Earl. Next, everyone who is both an uncle of Reyes and an uncle of Corey is not a schoolmate of Earl. All this entails that some uncle of Dominic is not an uncle of Reyes or not an uncle of Corey.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_14",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: First, every opponent to FC Mariupol is an ex-supporter of Hertha BSC Berlin or an ex-supporter of Bayer 04 Leverkusen. Second, every fan of FC Utrecht is not an ex-supporter of Hertha BSC Berlin or not an ex-supporter of Bayer 04 Leverkusen. So, necessarily, being an opponent to FC Mariupol is sufficient for not being a fan of FC Utrecht.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_97",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Consumer research aims at understanding whether users of some products also tend to consume other ones, or not. The following argument seeks to clarify some such relations: First premise: Being a regular consumer of Kiss My Face soap is necessary for being a regular user of Nag Champa soap. Second premise: Whoever is rare consumer of John Frieda shampoo is at least one of these: a regular consumer of Mrs. Meyer's soap, a regular user of Nag Champa soap or a regular user of René Furterer shampoo. Third premise: No regular consumer of Mrs. Meyer's soap is a regular consumer of Kiss My Face soap. Therefore, whoever is a rare consumer of John Frieda shampoo is not a regular consumer of Kiss My Face soap or a regular user of René Furterer shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_20",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nSuppose you observe an economy where prices are falling and real GDP is rising. This may have been caused by\n\nOptions:\n(A) a decrease in foreign direct investment.\n(B) a sudden increase in unemployment.\n(C) an increase in inflation.\n(D) an increase in government spending.\n(E) an advance in technology.\n(F) a decrease in government spending.\n(G) stagflation.\n(H) an increase in taxes.\n(I) a decrease in technology.\n(J) a decrease in national income.\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_95",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nWhat is Delta Burke's character's job on the sitcom 'Designing Women'?\n\nOptions:\n(A) furniture designer\n(B) fashion stylist\n(C) event planner\n(D) interior designer\n(E) architect\n(F) floral designer\n(G) graphic designer\n(H) magazine editor\n(I) fashion designer\n(J) website designer\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_37",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nWhen a woman thinks that she probably is a lesbian, she is at the:\n\nOptions:\n(A) exploration stage\n(B) understanding stage\n(C) denial stage\n(D) revelation stage\n(E) tolerance stage\n(F) confusion stage\n(G) curiosity stage\n(H) pride stage\n(I) confirmation stage\n(J) acceptance stage\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_40",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nLet $A=\\{n+\\sum_{p=1}^{\\infty} a_p 2^{-2p}: n \\in \\mathbf{Z}, a_p=0 or 1 \\}$. What is the Lebesgue measure of A?\n\nOptions:\n(A) 1.5\n(B) 0.25\n(C) 4.0\n(D) 0.5\n(E) 2.0\n(F) Infinity\n(G) The measure is undefined\n(H) 1.0\n(I) 0.0\n(J) 3.0\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_4",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: First premise: Being an expert of Aberdeen FC is sufficient for not being a follower of Club Atlético de Madrid. Second premise: Every expert of Aberdeen FC is not a fan of AZ Alkmaar or not a follower of Club Atlético de Madrid. Therefore, whoever is an expert of Aberdeen FC is not a fan of AZ Alkmaar.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_75",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, if something is not an ingredient of Skin Tint FX, then that thing is not an ingredient of NYC Nail Glossies or not an ingredient of Eyebrow Kit. Now, being an ingredient of Eyebrow Kit is necessary for not being an ingredient of EYE SHADOW No 101. Moreover, whatever is not an ingredient of EYE SHADOW No 101 is an ingredient of NYC Nail Glossies. So, necessarily, nothing is neither an ingredient of EYE SHADOW No 101 nor an ingredient of Skin Tint FX.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_99",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, everyone who is both a rare consumer of Pantene shampoo and an occasional purchaser of Herbal Essences shampoo is a frequent consumer of Tom's of Maine soap or a regular user of Mysore soap. Now, every frequent consumer of Tom's of Maine soap is neither a rare consumer of Pantene shampoo nor an occasional purchaser of Herbal Essences shampoo. We may conclude that everyone who is not both a rare consumer of Pantene shampoo and an occasional purchaser of Herbal Essences shampoo is however a regular user of Mysore soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_82",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Siri a stepsister of Mary? Is Susan related to Kate? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First premise: Whoever is a great-grandmother of Dawn and a sister of Nancy is not a great-grandmother of Jaime. We may conclude that everyone who is not a great-grandmother of Jaime is however a great-grandmother of Dawn and a sister of Nancy.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_26",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: To begin with, Jose is an admirer of AEK Athens FC. Moreover, every admirer of AEK Athens FC is an expert of Feyenoord. All this entails that Jose is an expert of Feyenoord.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_68",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: Every expert of AS Saint-Étienne is an admirer of FC Krasnodar. Every ex-fan of FC Sion is not an expert of AS Saint-Étienne or not an ex-fan of Osmanlıspor. Being an admirer of FC Krasnodar is necessary for being an ex-fan of Osmanlıspor. We may conclude: Being an ex-fan of FC Sion is sufficient for being an admirer of FC Krasnodar.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_21",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First, Cecil is a schoolmate of Tyler. Second, nobody is neither a schoolmate of Tyler nor a nephew of Owen. So, necessarily, Cecil is not a nephew of Owen.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_72",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nWhat have been the results of studies which investigated the tip-of-the-tongue(TOT) state?\n\nOptions:\n(A) People in TOT state cannot recall any characteristics of the target word.\n(B) The TOT state is exclusively linked to the recall of proper nouns.\n(C) Age is an irrelevant factor in the frequency of TOT occurrences.\n(D) People use semantic and phonetic characteristics associated with a word for the retrieval process in memory.\n(E) The TOT state typically resolves without the individual recalling the target word.\n(F) The TOT state is an indication of memory loss.\n(G) Individuals can recall only the first letter of the target word during TOT.\n(H) TOT is more common in individuals with a limited vocabulary.\n(I) Only phonetic characteristics help in memory retrieval.\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_10",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nObject relations therapy is similar to Freudian psychodynamic therapy in its primary focus on\n\nOptions:\n(A) the neutral role of the therapist\n(B) the client's interpersonal relationships in adulthood\n(C) early childhood experiences\n(D) the client's conscious thoughts and feelings\n(E) the use of cognitive behavioral strategies\n(F) issues of attachment and separation\n(G) the ego, id, and superego\n(H) the impact of social factors on mental health\n(I) the role of the family system in the client's mental health\n(J) the exploration of dreams and their meanings\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_29",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, whoever is a loyal buyer of Bentley Organic soap is not a regular user of Paul Mitchell soap. Now, whoever is an owner of a Lush soap and an infrequent user of Proactiv soap is not a loyal buyer of Bentley Organic soap. We may conclude: Every owner of a Lush soap who is an infrequent user of Proactiv soap is also a regular user of Paul Mitchell soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_71",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nA defendant was prosecuted for murder. At trial, the prosecutor called a police detective to testify. The detective, who questioned the defendant at the station house after his arrest, testified that the defendant initially declared his innocence. The detective further testified that when given the opportunity to take a lie detector test, the defendant refused. The defendant's attorney did not object to the detective's testimony. The defendant was convicted and sentenced to prison. The defendant, who is now represented by a new attorney, appeals, claiming that it was error to admit the detective's testimony. The appellate court should find\n\nOptions:\n(A) plain error, because the trial court should have acted on its own motion to order reference to the lie detector test stricken.\n(B) no error, because the defendant refused the lie detector test, implying guilt\n(C) harmless error, because the defendant's statements were admissions.\n(D) harmless error, because the defendant's refusal to take the lie detector test was relevant information for the jury.\n(E) harmless error, because the defendant was given the opportunity to defend his statements\n(F) harmless error, because the defendant's trial attorney failed to preserve the argument by timely objection.\n(G) plain error, because the detective's testimony was hearsay\n(H) plain error, because the defendant was not read his rights prior to the questioning\n(I) no error, because the detective's testimony was valid evidence\n(J) plain error, because admission of the detective's testimony violated the defendant's privilege against self-incrimination.\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_73",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First of all, being an ex-fan of Villarreal CF is necessary for being a member of SK Rapid Wien. Next, some supporter of Östersunds FK is not an ex-fan of Villarreal CF. It follows that somebody is a supporter of Östersunds FK and not a member of SK Rapid Wien.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_96",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nThe financial aid office at a state university conducts a study to determine the total student costs per semester. All students are charged $4500 for tuition. The mean cost for books is $350 with a standard deviation of $65. The mean outlay for room and board is $2800 with a standard deviation of $380. The mean personal expenditure is $675 with a standard deviation of $125. Assuming independence among categories, what is the standard deviation of the total student costs?\n\nOptions:\n(A) $700\n(B) $24\n(C) $405\n(D) $190\n(E) $510\n(F) $570\n(G) $320\n(H) $91\n(I) $800\n(J) $635\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_61",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nConsidering Wendt's three cultures of anarchy; which of the following defines the Lockean culture?\n\nOptions:\n(A) A culture characterized by friendship, where force and violence is eschewed in favour of cooperation in matters of security.\n(B) A culture in which actors are completely self-reliant and do not seek help from others.\n(C) A culture within which survival relies on military power, security dilemmas abound, and security is a zero-sum game.\n(D) A culture characterized by complete distrust, where actors only rely on their own military power for survival.\n(E) A culture where actors regard each other as threats but do not resort to violence.\n(F) A culture characterized by mutual understanding and inter-state cooperation without the need for military power.\n(G) A culture characterized by rivalry, which has dominated since the beginning of the modern system of states and in which actors regard each other as rivals but exercise some restraint in violence.\n(H) A culture where every state is for itself, and there is no cooperation between actors.\n(I) A culture characterized by constant warfare with no restraints on violence.\n(J) A culture that exists some of the time, but not all the time, in which no self-restraint exists and actors cannot rely on each other for help.\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_35",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First premise: Being a workmate of Monte is necessary for not being an ancestor of Patrick. Second premise: Not being an ancestor of Nathan is sufficient for not being a workmate of Monte. It follows that being an ancestor of Nathan is necessary for not being an ancestor of Patrick.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_26",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nThe energy from electromagnetic waves in equilibrium in a cavity is used to melt ice. If the Kelvin temperature of the cavity is increased by a factor of two, the mass of ice that can be melted in a fixed amount of time is increased by a factor of\n\nOptions:\n(A) 3\n(B) 4\n(C) 1\n(D) 32\n(E) 8\n(F) 0.5\n(G) 1.5\n(H) 2\n(I) 64\n(J) 16\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_92",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\n One mole of Ar initially at 310 . K undergoes an adiabatic expansion against a pressure $P_{\\text {external }}=0$ from a volume of $8.5 \\mathrm{~L}$ to a volume of $82.0 \\mathrm{~L}$. Calculate the final temperature using the ideal gas\n\nOptions:\n(A) 275 K\n(B) 250 K\n(C) 225 K\n(D) 305 K\n(E) 330$\\mathrm{~K}$\n(F)  310$\\mathrm{~K}$\n(G) 290$\\mathrm{~K}$\n(H) 350$\\mathrm{~K}$\n(I) 400 K\n(J) 370 K\n\nResponse with the correct letter only.",
+        "answer": "F",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_94",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to grasp who is consuming which products. The following argument pertains to this question: First of all, every rare consumer of KMS shampoo who is an owner of a Aveeno shampoo is a rare consumer of Colgate-Palmolive soap or a regular user of Sunsilk shampoo. Next, no rare consumer of Colgate-Palmolive soap is both a rare consumer of KMS shampoo and an owner of a Aveeno shampoo. Therefore, every rare consumer of KMS shampoo who is an owner of a Aveeno shampoo is also a regular user of Sunsilk shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_97",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nContractionary monetary policy implies which of the following about the discount rate the nominal interest rate and aggregate demand? Discount rate      Nominal interest rate      Aggregate demand\n\nOptions:\n(A) Increases            Increases      Increases\n(B) Decreases            Decreases      Decreases\n(C) Decreases            Increases      Decreases\n(D) Increases            Increases      Decreases\n(E) Decreases            Decreases      Increases\n(F) Increases            No change      Decreases\n(G) No change            Increases      Decreases\n(H) Increases            Decreases      Increases\n(I) Decreases            Increases      Increases\n(J) Increases            Decreases      Decreases\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_58",
+        "source": "mmlu_pro",
+        "category": "health",
+        "question": "Subject: health\nIdentity refers to one's\n\nOptions:\n(A) Financial status and societal position\n(B) Control over one's own life story\n(C) Level of intelligence and education\n(D) Individual perception of societal norms\n(E) Coherent sense of self\n(F) Physical appearance and overall personality\n(G) Capacity to maintain emotional balance\n(H) Use of a particular coping strategy\n(I) Ability to adapt to change\n(J) Influence on others\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_55",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nWhich step explains how to find the value of a in 6a = 72?\n\nOptions:\n(A) divide both sides by 6\n(B) multiply both sides by 6\n(C) add 6 to 72\n(D) add 6 to both sides\n(E) subtract 72 from both sides\n(F) add 72 to both sides\n(G) divide both sides by 72\n(H) multiply both sides by 72\n(I) subtract 6 from 72\n(J) subtract 6 from both sides\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_53",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nA ball is released from rest at a certain height. What is its velocity after falling 256 ft?\n\nOptions:\n(A) 64 ft/sec\n(B) 160 ft/sec\n(C) 80 ft/sec\n(D) 256 ft/sec\n(E) 128 ft/sec\n(F) 192 ft/sec\n(G) 300 ft/sec\n(H) 100 ft/sec\n(I) 224 ft/sec\n(J) 32 ft/sec\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_20",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: Every supporter of Tottenham Hotspur is not an expert of Trabzonspor AŞ and not a backer of US Sassuolo Calcio. Every backer of US Sassuolo Calcio who is an expert of Trabzonspor AŞ is a supporter of Tottenham Hotspur or a devotee of FC Zenit. In consequence, everyone who is not both an expert of Trabzonspor AŞ and a backer of US Sassuolo Calcio is a devotee of FC Zenit.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_31",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, no stepbrother of Bryan is both a nephew of Wilburn and a son of Howard. Now, whoever is not a son of Howard is a son of Adrian. Moreover, nobody is neither a nephew of Wilburn nor a son of Adrian. Hence, everyone who is a stepbrother of Bryan is a son of Adrian, too.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_51",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: It is false that Colleen is an ancestor of Cheryle. Whoever is a stepsister of Esther is not an ancestor of Cheryle. It follows that it is false that Colleen is a stepsister of Esther.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_24",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Consumer research aims at understanding whether users of some products also tend to consume other ones, or not. The following argument seeks to clarify some such relations: To begin with, nobody is neither a frequent consumer of Bath & Body Works soap nor an occasional purchaser of Clearly Natural soap. Moreover, nobody is neither a rare consumer of Nioxin shampoo nor an occasional purchaser of Clearly Natural soap. Finally, every occasional purchaser of Kirk's soap is a frequent consumer of Bath & Body Works soap or a rare consumer of Nioxin shampoo. We may conclude: Being an occasional purchaser of Clearly Natural soap is necessary for being an occasional purchaser of Kirk's soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_68",
+        "source": "mmlu_pro",
+        "category": "biology",
+        "question": "Subject: biology\nThis biome contains plants whose roots cannot go deep due to the presence of a permafrost.\n\nOptions:\n(A) Savanna\n(B) Taiga\n(C) Tundra\n(D) Chaparral\n(E) Alpine\n(F) Grassland\n(G) Desert\n(H) Wetlands\n(I) Deciduous forests\n(J) Rainforest\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_47",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nWhen you drop a ball from rest it accelerates downward at 9.8 m/s^2. If you instead throw it downward assuming no air resistance its acceleration immediately after leaving your hand is\n\nOptions:\n(A) more than 9.8 m/s2\n(B) less than 9.8 m/s2\n(C) Greater if the ball is thrown with a force\n(D) 19.6 m/s2\n(E) Cannot say unless the speed of throw is given.\n(F) Dependent on the angle of the throw\n(G) Not accelerated, it maintains the speed of the throw.\n(H) Zero, as the ball is in free fall\n(I) Equal to the speed of the throw\n(J) 9.8 m/s2\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_81",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nIf there is a conflict between a congressional act and a valid treaty, how is it resolved?\n\nOptions:\n(A) The conflict is resolved through a Congressional vote\n(B) The president decides\n(C) The Supreme Court decides\n(D) The valid treaty always prevails\n(E) The United Nations intervenes\n(F) The congressional act always prevails\n(G) The Secretary of State decides\n(H) The last in time prevails\n(I) The conflict is resolved through a national referendum\n(J) It is automatically deemed unconstitutional\n\nResponse with the correct letter only.",
+        "answer": "H",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_66",
+        "source": "mmlu_pro",
+        "category": "computer science",
+        "question": "Subject: computer science\nA \"strictly binary tree\" is a binary tree in which every node that is not a leaf has two children. Suppose that for a class of strictly binary trees there exists c > 0 such that, for any tree in the class, the ratio of the lengths of any two root-to-leaf paths is bounded above by c. Which of the following best characterizes the height h of any tree in this class, where N is the number of nodes in the tree and N > 1 ?\n\nOptions:\n(A) h <= log2(N)\n(B) h = log2(cN)\n(C) h > c log2(N)\n(D) h < 1/c * log2(N)\n(E) h < c log2(N)\n(F) h > log2(N)\n(G) h <= c log2(N)\n(H) h > log2(cN)\n(I) h = c log2(N)\n(J) h = 1/c * log2(N)\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_34",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nThe 'Arkansas toothpick' is better known by what name?\n\nOptions:\n(A) Catfish\n(B) Scottie Pippen\n(C) spare rib\n(D) Bowie knife\n(E) Diamond blade\n(F) Razorback\n(G) Huckleberry pie\n(H) pinkie finger\n(I) Ozark trail\n(J) Cherokee rose\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_8",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nA psychologist is asked to see a 10-year-old child for counseling in a school setting. Which of the following statements describes the best way for the psychologist to meet the prescribed ethical responsibility\n\nOptions:\n(A) The parent(s) provide(s) written consent and the psychologist obtains the child's assent non-verbally\n(B) Both the parent(s) and the child provide written consent to therapy for the child\n(C) The child provides written and verbal consent to therapy\n(D) The parent(s) provide(s) written consent and the child assents verbally to participate in therapy\n(E) The psychologist obtains written consent from both the school administration and the parent(s)\n(F) The school administration provides written consent and the child assents verbally to participate in therapy\n(G) The parent(s) provide(s) written and verbal consent to therapy for the child\n(H) The parent(s) provide(s) verbal consent and the child provides written consent to participate in therapy\n(I) The child provides verbal assent to participate in therapy\n(J) The psychologist obtains verbal consent from the school administration\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_10",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: First of all, no member of Juventus is an expert of Getafe CF. Next, somebody is a follower of West Ham United FC and an expert of Getafe CF. So, necessarily, not every follower of West Ham United FC is a member of Juventus.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_44",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nA piece of ground glass of diameter D is illuminated uniformly by a laser beam, and a speckle pattern is formed on a screen at a distance L. Show that the smallest detail in the pattern is of order of size (\\lambdaL/ D), where \\lambda is the wavelength of the beam of light. If the screen is viewed from a distance of 250 mm and if L = 2 m, how large must the ground glass be to make the smallest detail unobservable to the eye? (\\lambda = 632.8 nm)\n\nOptions:\n(A) 13.3 mm\n(B) 10.3 mm\n(C) 15.3 mm\n(D) 12.3 mm\n(E) 9.3 mm\n(F) 16.3 mm\n(G) 8.3 mm\n(H) 7.3 mm\n(I) 11.3 mm\n(J) 14.3 mm\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_18",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, being an ingredient of Hope Moisture Mask is sufficient for being an ingredient of Miracle Concealer. Second, nothing is neither an ingredient of All Day Body Wash nor an ingredient of Hope Moisture Mask. We may conclude: Being an ingredient of All Day Body Wash is sufficient for not being an ingredient of Miracle Concealer.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_22",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nFor the equation: 3 x − 4(x − 2) + 6 x − 8 = 0, find the value of x.\n\nOptions:\n(A) 0\n(B) -2\n(C) 2\n(D) 5\n(E) 1\n(F) 6\n(G) -1\n(H) −4\n(I) 4\n(J) 3\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_40",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: To start with, every critic of FC Ufa is a supporter of İstanbul Başakşehir. Now, every critic of FC Ufa is a supporter of İstanbul Başakşehir or a critic of PFC CSKA Moskva or an expert of Randers FC. Therefore, every critic of FC Ufa is a critic of PFC CSKA Moskva or an expert of Randers FC.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_18",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nWhat is termed “catharsis” in psychoanalytic theory might be described by behaviorists as\n\nOptions:\n(A) redirection of anxiety because of therapeutic influences\n(B) a decrease in affective responses because of therapeutic directions to the client to make such decreases\n(C) a method to address suppressed traumatic experiences\n(D) an elevation of emotional response due to cognitive behavior therapy\n(E) a shift in behavioral patterns due to therapeutic suggestions\n(F) reduction of emotional response by an extinction procedure\n(G) a control of emotional response due to positive reinforcement\n(H) a decrease in anxiety levels due to mindfulness techniques\n(I) increase in emotional response due to therapeutic interventions\n(J) inhibition of emotional response because of learned cognitive controls\n\nResponse with the correct letter only.",
+        "answer": "F",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_53",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Siri a stepsister of Mary? Is Susan related to Kate? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To begin with, no great-grandmother of Doreen is a half-sister of Kathy. Moreover, every great-grandmother of Doreen is a workmate of Inocencia or an ancestor of Wanda or a half-sister of Kathy. Finally, being a great-grandmother of Doreen is sufficient for not being a workmate of Inocencia. So, necessarily, every great-grandmother of Doreen is an ancestor of Wanda.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_9",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: To begin with, everyone who is a grandson of Dominic is a workmate of James, too. Moreover, whoever is neither a son of Cody nor a son of Ivan is a grandson of Dominic. We may conclude: Whoever is none of this: a son of Cody or son of Ivan, is a workmate of James.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_63",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Consumer research aims at understanding whether users of some products also tend to consume other ones, or not. The following argument seeks to clarify some such relations: First, Nick is a frequent consumer of Colgate-Palmolive soap. Second, being a frequent consumer of Burt's Bees soap or not being a frequent consumer of Colgate-Palmolive soap is sufficient for being an occasional purchaser of Redken shampoo. All this entails that it is not the case that Nick is an occasional purchaser of Redken shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_36",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to grasp who is consuming which products. The following argument pertains to this question: First, whoever is not a rare consumer of Lever soap is an infrequent user of TRESemmé shampoo. Second, there exists an infrequent user of TRESemmé shampoo who is not an occasional purchaser of Paul Mitchell soap or not an occasional purchaser of Zest soap. In consequence, some rare consumer of Lever soap is not both an occasional purchaser of Paul Mitchell soap and an occasional purchaser of Zest soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_79",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Consumer research aims at understanding whether users of some products also tend to consume other ones, or not. The following argument seeks to clarify some such relations: First premise: Oliver is not a regular user of Organix Hair shampoo. Second premise: Everyone who is not both a regular user of Organix Hair shampoo and a rare consumer of Purpose soap is however a loyal buyer of Kiss My Face soap. We may conclude that Oliver is a loyal buyer of Kiss My Face soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_25",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nA boy found a bicycle lock for which the combination was unknown. The correct combination is a four-digit number, $d_1 d_2 d_3 d_4$, where $d_i, i=1,2,3,4$, is selected from $1,2,3,4,5,6,7$, and 8 . How many different lock combinations are possible with such a lock?\n\nOptions:\n(A) 32768\n(B) 8192\n(C) 2048\n(D) 1000\n(E) 7000\n(F) 256\n(G)  4096\n(H) 16384\n(I) 1024\n(J) 512\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_82",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nWhich of the following statements regarding an individual’s suspended passive activity losses is correct?\n\nOptions:\n(A) Suspended losses can only be utilized against active income, not portfolio income.\n(B) Suspended losses must be carried forward five years and back two years.\n(C) A maximum of 75% of the suspended losses can be used each year when an election is made to forgo the carryback period.\n(D) Suspended losses must be carried back three years and forward seven years.\n(E) Suspended losses can be carried forward, but not back, until utilized.\n(F) Suspended losses can be carried back three years, but not forward.\n(G) $3,000 of suspended losses can be utilized each year against portfolio income.\n(H) A maximum of 50% of the suspended losses can be used each year when an election is made to forgo the carryback period.\n(I) Only 25% of the suspended losses can be used each year without any carryback or carryforward period.\n(J) Suspended losses can be carried back and forward indefinitely until utilized.\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_42",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nInternet traffic is expected to grow by 400% in the next few years. What is predicted to be the main driver of this?\n\nOptions:\n(A) Video\n(B) Gaming\n(C) Email communication\n(D) Virtual Reality applications\n(E) Online auctions\n(F) Social media usage\n(G) Online consumer goods purchases\n(H) E-book downloads\n(I) Online education platforms\n(J) Music\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_30",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nWhat are factors which affect concept attainment and how does each affect the learning of concepts?\n\nOptions:\n(A) The factors are the socioeconomic status of the student, the educational policies in place, and the consistency of teaching styles.\n(B) The factors include the pacing of the curriculum, the extracurricular activities of the student, and peer influence.\n(C) The factors which affect concept attainment are the dominance of cues in the stimuli, feedback and reinforcement after performance, and the selection and organization of information.\n(D) The factors are the student's genetic predispositions, the color of the classroom walls, and the seating arrangements.\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_98",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, Andres is a member of Paris Saint-Germain. Second, it is false that Andres is a follower of FC Mariupol. Third, whoever is a follower of FC Mariupol and a member of Paris Saint-Germain is also a devotee of FC Arouca.therefore, Andres is not a devotee of FC Arouca.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_30",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: To start with, every opponent to FC Dnipro is an opponent to West Ham United FC or an expert of SCR Altach. Now, being a backer of Chelsea FC is necessary for not being an expert of SCR Altach. Moreover, nobody is neither an opponent to West Ham United FC nor a backer of Chelsea FC. All this entails that being a backer of Chelsea FC is necessary for being an opponent to FC Dnipro.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_7",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nJennifer is competing in a marathon, which is a 26.2-mile race. If Jennifer runs the first half of the race at 8 mph and the second half of the race at 6 mph, approximately how many hours does it take for her to complete the race?\n\nOptions:\n(A) 3.00\n(B) 4.50\n(C) 4.00\n(D) 3.82\n(E) 3.50\n(F) 2.62\n(G) 4.12\n(H) 3.74\n(I) 3.90\n(J) 5.00\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_2",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: First, vitamin A is an ingredient of LIQUID EYELINER. Second, every ingredient of BC Eye Cream 15 ml is not an ingredient of Mango Lip Butter or not an ingredient of LIQUID EYELINER. Therefore, it is not the case that Vitamin A is an ingredient of BC Eye Cream 15 ml.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_23",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: First premise: Whatever is not an ingredient of Shimmer Veil is an ingredient of Snowcastle. Second premise: Every ingredient of Liquid Eye liner is not an ingredient of Love Boat or not an ingredient of Shimmer Veil. Third premise: Being an ingredient of Snowcastle is necessary for not being an ingredient of Love Boat. We may conclude that everything that is an ingredient of Liquid Eye liner is an ingredient of Snowcastle, too.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_93",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\nFive resistances of 10, 15, 20, 25, and 30 ohms are connected in parallel. Calculate the joint resistance.\n\nOptions:\n(A) 3.46 ohms\n(B) 4.56 ohms\n(C) 8.23 ohms\n(D) 4.12 ohms\n(E) 6.78 ohms\n(F) 7.89 ohms\n(G) 1.92 ohms\n(H) 2.34 ohms\n(I) 2.21 ohms\n(J) 5.67 ohms\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_64",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, every fan of FC Lugano is neither a devotee of PFC CSKA Moskva nor an ex-supporter of SV Zulte Waregem. We may conclude: Whoever is none of this: a devotee of PFC CSKA Moskva or ex-supporter of SV Zulte Waregem, is a fan of FC Lugano.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_6",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nHow many positive integers are factors of 120 and also factors of 40?\n\nOptions:\n(A) 2\n(B) 1\n(C) 4\n(D) 8\n(E) 5\n(F) 7\n(G) 3\n(H) 12\n(I) 10\n(J) 6\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_48",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To begin with, Carmen is a daughter of Hattie. Moreover, being a niece of Shona is sufficient for not being a daughter of Hattie. From this follows: Carmen is not a niece of Shona.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_3",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: First, no devotee of FK Partizan is an expert of Southampton FC. Second, no critic of FC Spartak Moskva is an expert of Southampton FC. Third, to be a critic of FC Spartak Moskva or a devotee of FK Partizan is necessary for being an admirer of Qarabağ FK. Hence, no admirer of Qarabağ FK is an expert of Southampton FC.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_65",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nWhen a firm is earning a normal profit from the production of a good, it is true that\n\nOptions:\n(A) total revenues from production are equal to implicit costs.\n(B) total revenues from production are equal to explicit costs.\n(C) explicit costs are higher than implicit costs.\n(D) total revenues from production are equal to the sum of explicit and implicit costs.\n(E) total revenues from production are lower than the sum of explicit and implicit costs.\n(F) explicit costs are equal to implicit costs.\n(G) implicit costs are higher than explicit costs.\n(H) total revenues from production are higher than the sum of explicit and implicit costs.\n(I) total revenues from production are equal to double the sum of explicit and implicit costs.\n(J) implicit costs are equal to the difference of total revenues from production and explicit costs.\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_70",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nIf the world price of copper exceeds the domestic (U.S.) price of copper we would expect\n\nOptions:\n(A) the demand for U.S. copper to fall.\n(B) the United States to impose a tariff on imported copper to protect domestic producers.\n(C) the United States to subsidize domestic copper producers.\n(D) the United States to import more copper.\n(E) a decrease in the U.S. production of copper.\n(F) the demand for imported copper in the U.S. to fall.\n(G) a growing trade deficit in the United States in goods and services.\n(H) the domestic price of copper to increase.\n(I) the United States to be a net exporter of copper.\n(J) the United States to impose quotas on copper exports.\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_49",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, no ex-supporter of Getafe CF is a critic of Kilmarnock FC. Second, everyone who is a friend of R. Charleroi SC is a critic of Kilmarnock FC, too. Therefore, whoever is not a friend of R. Charleroi SC is an ex-supporter of Getafe CF.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_78",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: Whoever is not a cousin of Andres is a workmate of Isaac. Nobody is neither a grandson of Reyes nor a workmate of Isaac. No stepbrother of Phillip is both a grandson of Reyes and a cousin of Andres. Therefore, being a workmate of Isaac is necessary for being a stepbrother of Phillip.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_32",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: First, everyone who is both an opponent to Real Sociedad de Fútbol and an ex-fan of Beşiktaş JK is a follower of Liverpool FC, too. Second, being an admirer of HŠK Zrinjski is sufficient for not being an opponent to Real Sociedad de Fútbol. Third, whoever is an admirer of HŠK Zrinjski is not an ex-fan of Beşiktaş JK. In consequence, every admirer of HŠK Zrinjski is a follower of Liverpool FC.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_69",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: Being a stepbrother of Benjamin is necessary for being a grandson of Alan. Every half-brother of Melvin is a stepbrother of Benjamin. Everyone who is not a cousin of Solomon and not a stepbrother of Dominic is a grandson of Alan or a half-brother of Melvin. So, necessarily, someone who is not a stepbrother of Benjamin is a cousin of Solomon or a stepbrother of Dominic.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_23",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nAn object is placed 60 cm from a thick double convex lens, with faces of radii of curvature 20 cm and 30 cm, with thickness = 2 cm, and index of refraction 1.5. Find the position of the image.\n\nOptions:\n(A) 50 cm\n(B) - 20 cm\n(C) 30 cm\n(D) - 120 cm\n(E) - 40 cm\n(F) - 10 cm\n(G) 70 cm\n(H) - 80 cm\n(I) - 100 cm\n(J) - 60 cm\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_85",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: To begin with, everyone who is neither a cousin of Valerie nor a classmate of Mitzi is a close friend of Kathryn or a workmate of Anita. Moreover, every close friend of Kathryn is a classmate of Mitzi or a cousin of Valerie. It follows that whoever is none of this: a cousin of Valerie or classmate of Mitzi, is a workmate of Anita.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_0",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\nA 2 ft high vertical plate is maintained at 200°F. If steam at 15psiais condensing on the plate, determine the average heat transfer coefficient of the plate.\n\nOptions:\n(A) 7500 Btu/hr-ft^2-°F\n(B) 969.7 Btu/hr-ft2-°F\n(C) 540 Btu/hr-ft^2-°F\n(D) 1200 Btu/hr-ft^2-°F\n(E) 1665 Btu/hr-ft2-°F\n(F) 2500 Btu/hr-ft^2-°F\n(G) 213.03 Btu/hr-ft2-°F\n(H) 8467.1 Btu/hr-ft2-°F\n(I) 450 Btu/hr-ft^2-°F\n(J) 3000 Btu/hr-ft^2-°F\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_28",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nThe color of light most intense in the solar radiation curve is\n\nOptions:\n(A) white\n(B) ultraviolet\n(C) green\n(D) infrared\n(E) orange\n(F) blue\n(G) pink\n(H) violet\n(I) red\n(J) yellow-green\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_60",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nA plaintiff sued a trucking company for injuries allegedly suffered when a speeding truck jackknifed and struck her car. Which of the following pieces of evidence, if offered by the plaintiff, is most likely to be admitted by the court?\n\nOptions:\n(A) Testimony from the plaintiff's doctor about her previous health conditions.\n(B) Testimony of a surprise witness to the accident when the court is willing to grant the trucking company a continuance to prepare for crossexamination.\n(C) Testimony from the plaintiff's boss concerning the amount of time she has missed work, when payroll records had already been admitted as evidence of the plaintiff's lost wages.\n(D) Testimony from the plaintiff's mother about her daughter's pain and suffering.\n(E) Testimony concerning subsequent repairs to the truck paid for by the trucking company where they have stipulated to ownership.\n(F) Testimony from the trucking company's insurance company about their willingness to settle the case.\n(G) Color pictures of a plastic surgeon operating on the plaintiff showing the incision and bloody surgical tools.\n(H) Testimony from a mechanic who inspected the truck after the accident and found it to be in perfect condition.\n(I) Testimony from the truck driver's spouse concerning the driver's habit of speeding.\n(J) Photographs of the plaintiff's car before the accident, showing it in a damaged state.\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_70",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First premise: Terry is a grandson of Ward. Second premise: Every grandson of Paul is an uncle of Earl and a grandson of Ward. We may conclude that Terry is a grandson of Paul.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_45",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First premise: Not being a close friend of Williams is sufficient for not being a nephew of Rolando. All this entails that every nephew of Rolando is a close friend of Williams.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_86",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nWhat is the difference in the way prices are determinedin centrallyplanned vs. capitalist economies? What consequencesdoes this difference have in terms of the functionprices perform in the two systems?\n\nOptions:\n(A) In capitalist economies, prices are set by international regulatory bodies, while centrally planned economies allow for individual negotiation of prices.\n(B) Centrally planned economies have prices that are fixed at the beginning of each fiscal year, while capitalist economies allow prices to fluctuate daily based on stock market trends.\n(C) Prices in both systems are determined by a central authority, but the criteria for setting prices differ.\n(D) Capitalist economies fix prices based on production costs alone, while centrally planned economies adjust prices according to social welfare goals.\n(E) Centrally planned economies use market signals to set prices, whereas capitalist economies use government committees.\n(F) Prices in centrally planned economies reflect consumer demand\n(G) Prices in capitalist economies are determined by central planning, while in centrally planned economies prices are set through competitive bidding.\n(H) Both systems use market-determined prices\n(I) Market-determined prices reflect relative consumer demands and relative scarcities of goods, while prices set by central planning agencies are for judging the comparative technical efficiency of various production units.\n(J) Prices are set by the government in capitalist economies\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_60",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: First, every expert of PFC Ludogorets 1945 is an ex-fan of KF Skënderbeu. Second, every expert of PFC Ludogorets 1945 is an opponent to OGC Nice. Third, some fan of Burnley FC is an opponent to OGC Nice and an ex-fan of KF Skënderbeu. It follows that some fan of Burnley FC is an expert of PFC Ludogorets 1945.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_76",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nAn isobar map shows lines connecting all points of equal\n\nOptions:\n(A) wind speed\n(B) elevation\n(C) precipitation\n(D) population density\n(E) surface temperature\n(F) daylight hours\n(G) humidity levels\n(H) cloud coverage\n(I) atmospheric pressure\n(J) air quality\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_29",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nWhat is the economic effect of the increase in the number of financial intermediaries?\n\nOptions:\n(A) Decreases the diversity of financial products available\n(B) Decreases the number of financial intermediaries\n(C) Reduces the overall liquidity in the financial system\n(D) Decreases the velocity of money\n(E) Leads to a decrease in consumer lending options\n(F) Increases the velocity of money\n(G) Has no effect on the velocity of money\n(H) Enhances the direct investment into the economy\n(I) Increases the cost of capital for businesses\n(J) Stabilizes the stock market volatility\n\nResponse with the correct letter only.",
+        "answer": "F",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_62",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\nA liquid at 90°F is flowing at a rate of 40 gal/min through a horizontalpipe line of constant diameter 1.61 in. The pipe length is 50 ft. The system con-tains two 90° standard elbows, two valves and a tee joint across the flow. The density and viscosity of the fluid flowing at 90°F are 53lb_m/ft and 0.5 cp respectively. Calculate the pressure loss in the sys-tem with gate valves and then with globe valves. As-sume the valves are fully opened.\n\nOptions:\n(A) Pressure loss: - 2.75lb_f/in^2 (gate valve), - 5.00lb_f/in^2 (globe valve)\n(B) Pressure loss: - 2.54lb_f/in^2 (gate valve), - 5.52lb_f/in^2 (globe valve)\n(C) Pressure loss: - 2.00lb_f/in^2 (gate valve), - 3.50lb_f/in^2 (globe valve)\n(D) Pressure loss: - 4.54lb_f/in^2 (gate valve), - 7.52lb_f/in^2 (globe valve)\n(E) Pressure loss: - 1.00lb_f/in^2 (gate valve), - 6.00lb_f/in^2 (globe valve)\n(F) Pressure loss: - 3.24lb_f/in^2 (gate valve), - 6.24lb_f/in^2 (globe valve)\n(G) Pressure loss: - 3.00lb_f/in^2 (gate valve), - 4.00lb_f/in^2 (globe valve)\n(H) Pressure loss: - 2.54lb_f/in^2 (gate valve), - 4.52lb_f/in^2 (globe valve)\n(I) Pressure loss: - 3.54lb_f/in^2 (gate valve), - 6.52lb_f/in^2 (globe valve)\n(J) Pressure loss: - 1.54lb_f/in^2 (gate valve), - 4.52lb_f/in^2 (globe valve)\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_5",
+        "source": "mmlu_pro",
+        "category": "philosophy",
+        "question": "Subject: philosophy\n Which Hindu festival involves decorating the house with lights, setting off firecrackers and wearing new clothes?\n\nOptions:\n(A) Pongal\n(B) Ganesh Chaturthi\n(C) Janmashtami\n(D) Holi\n(E) Karva Chauth\n(F) Makar Sankranti\n(G) Deepavali\n(H) Navaratri\n(I) Raksha Bandhan\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_75",
+        "source": "mmlu_pro",
+        "category": "other",
+        "question": "Subject: other\nWhich of the following world regions is NOT considered one of the world's most densely populated regions?\n\nOptions:\n(A) South America\n(B) South Asia\n(C) North Africa\n(D) Northeast United States\n(E) Europe\n(F) Central Asia\n(G) Arctic Circle\n(H) Amazon Rainforest\n(I) Sahara Desert\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_33",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nA defendant met her friend at the electronics store where the friend worked. Unbeknownst to the defendant, her friend had taken a music player from the display case and stuffed it in her bag earlier in the day. Knowing that employees are subject to search when they leave the store, the friend surreptitiously put the music player into the defendant's bag. The defendant and her friend proceeded to a local tavern and drank shots of tequila. The friend became intoxicated and forgot to retrieve the stolen music player from the defendant's bag. After leaving the tavern, the defendant proceeded home. Upon opening her bag, she was surprised to see the music player. Believing that the music player had accidentally fallen into her bag at the bar, the defendant planned to return it the next day. The following day, however, the defendant changed her mind and decided to keep it. The defendant is guilty of\n\nOptions:\n(A) larceny.\n(B) possession of stolen property.\n(C) burglary.\n(D) receiving stolen property.\n(E) theft.\n(F) robbery.\n(G) neither receiving stolen property nor larceny.\n(H) receiving stolen property and larceny.\n(I) conspiracy to commit theft.\n(J) aiding and abetting theft.\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_12",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: Every ingredient of SILKY EYE PENCIL 13 is an ingredient of Eye Restore or an ingredient of 03 Bronzing Powder. No ingredient of SILKY EYE PENCIL 13 is an ingredient of 03 Bronzing Powder. We may conclude: Being an ingredient of SILKY EYE PENCIL 13 is sufficient for being an ingredient of Eye Restore.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_6",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Titanium oxide an ingredient of my washing power? Which chemicals does my perfume contain? It is really difficult to keep track of all chemicals one is regularly exposed to. The following argument seeks to clarify some such relations: Every ingredient of Sahara Saphire is both an ingredient of Pink Lotion Soap and an ingredient of Brushless Mascara. Cocamide is an ingredient of Pink Lotion Soap. Therefore, Cocamide is an ingredient of Sahara Saphire.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_27",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nWhen a person invents a new product, he is often granted a patent which is intended to protect his idea from being stolen by others. Explain how the issuance of patents fosters the growth of monopoly.\n\nOptions:\n(A) Patents have no effect on monopoly.\n(B) Patents are awarded to multiple inventors for the same idea, fostering competition rather than monopoly.\n(C) Patents ensure that only government-owned companies can become monopolies.\n(D) Patents grant exclusive rights for a short period, after which a monopoly is impossible.\n(E) Patents allow for an unlimited number of competitors, preventing any form of monopoly.\n(F) Patents hinder the growth of a monopoly.\n(G) Patents require the inventor to share the idea with the public, which leads to increased competition and no monopoly.\n(H) Patents always lead to monopoly.\n(I) A patent, as a barrier to entry, may cause a monopoly to arise.\n(J) Patents provide temporary monopoly rights which can be easily bypassed by competitors.\n\nResponse with the correct letter only.",
+        "answer": "I",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_17",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First premise: Everyone who is a devotee of Legia Warszawa is a follower of FK Kukësi, too. Second premise: No follower of FK Kukësi is a friend of Olympique de Marseille. Therefore, whoever is a devotee of Legia Warszawa is not a friend of Olympique de Marseille.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_83",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to grasp who is consuming which products. The following argument pertains to this question: First, Jonathan is a regular consumer of Eucalyptus soap. Second, being an owner of a Lever soap or not being a regular consumer of Eucalyptus soap is sufficient for being a frequent consumer of Herbal Essences shampoo. We may conclude that Jonathan is not a frequent consumer of Herbal Essences shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_51",
+        "source": "mmlu_pro",
+        "category": "law",
+        "question": "Subject: law\nOn May 19, a telephone operator for the local telephone company received a call in which a male voice said: \"I want to report that the downtown sporting arena is going to be blown up tonight. \" The caller then hung up. The line on which the call was made was a line owned by a woman. Immediately after receiving the call, the telephone operator reported the threatening conversation to the police. About half an hour later, during which time she had handled a number of other calls, the telephone operator received a call from a police officer who was at the woman's home. He asked her to listen to a voice. After she did, the officer asked the telephone operator if she could identify it. The telephone operator responded that she was positive that it was the voice of the person who had made the threat. As a result of the telephone operator's identification, the woman's boyfriend was arrested and charged with the crime of terrorist threatening. As a consequence of the arrest, the boyfriend lost his job and suffered embarrassment and ridicule in the community. At trial, however, the telephone operator's identification proved to be erroneous, and the boyfriend was exonerated. In a defamation action for slander by the boyfriend against the telephone operator and the telephone company, he will most likely\n\nOptions:\n(A) not succeed, because the telephone operator's erroneous identification was protected by a qualified privilege for statements made in the public interest.\n(B) not succeed, because the telephone operator's erroneous identification was made without actual malice.\n(C) not succeed, because the telephone operator's erroneous identification was a simple mistake.\n(D) succeed, because the telephone operator's erroneous identification resulted in financial harm.\n(E) succeed, because the telephone operator's erroneous identification constituted slander per Se.\n(F) succeed, because the telephone operator's erroneous identification resulted in the loss of his good reputation in the community.\n(G) succeed, because the telephone operator's erroneous identification was a reckless disregard for the truth.\n(H) succeed, because the telephone operator's erroneous identification resulted in public humiliation.\n(I) not succeed, because the telephone operator's erroneous identification was made in the course of her employment.\n\nResponse with the correct letter only.",
+        "answer": "A",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_55",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"It is not always easy to grasp who is consuming which products. The following argument pertains to this question: First of all, being a frequent consumer of KMS shampoo is necessary for being a regular consumer of Yardley London soap. Next, whoever is a regular user of Joico shampoo is not a frequent consumer of KMS shampoo. All this entails that no regular consumer of Yardley London soap is a regular user of Joico shampoo.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "bbh_fallback_54",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To start with, it is not the case that Homer is a classmate of Frank. Now, being a classmate of Edward is necessary for being a classmate of Frank. So, necessarily, it is not the case that Homer is a classmate of Edward.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_36",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\nA pipe is cooled internally by forced convection from the flow of a non-Newtonian fluid. The pipe is 5 ft. long, with a diameter of 1 in. The flow is measured at 600Ibm/hr, and the wall surface temperature is 200°F. Assume it is a laminar flow of a power-law fluid. Physical and flow properties are: \\rho = 65lbm/ft^3c_p = 0.5 Btu/lbm-°F k = 0.7 Btu/hr-ft-°F n = n' = 0.4 (constant) K = 94 lbm-sec^n-2/ft at 100°F = 42 lbm-sec^n-2/ft at 200°F A plot of log K vs. T°F is a straight line. If the fluid enters the section at 100°F, at what temperature does it leave?\n\nOptions:\n(A) 140°F\n(B) 170°F\n(C) 120°F\n(D) 160°F\n(E) 115°F\n(F) 110°F\n(G) 200°F\n(H) 100°F\n(I) 150°F\n(J) 130°F\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_69",
+        "source": "mmlu_pro",
+        "category": "health",
+        "question": "Subject: health\nWhich of the following statements about protein structure is correct?\n\n\nOptions:\n(A) Cross-links formed by reduction of -SH groups of cysteine to form disulphide bridges render the amino acid unavailable to digestion.\n(B) Cross-links between the &epsiv;-amino group of lysine and the carboxyl group of aspartate render the amino acid(s) unavailable for digestion.\n(C) All proteins have the same secondary structure\n(D) The arrangement of amino acids in a protein is its secondary structure\n(E) The sequence of amino acids in a protein is its quaternary structure\n(F) All proteins have the same tertiary structure\n(G) Cross-links between the &epsiv;-amino group of lysine and the carboxyl group of glutamate render the amino acid(s) unavailable for digestion.\n(H) All proteins have the same primary structure\n(I) Cross-links formed by oxidation of -SH groups of cysteine to form disulphide bridges render the amino acid unavailable to digestion.\n(J) The sequence of amino acids in a protein is its tertiary structure\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_13",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First, being an ancestor of Jonathan is sufficient for not being a grandson of Carmelo. Second, whoever is an ancestor of Jonathan is not a schoolmate of Reyes. Third, every grandson of Carmelo who is a schoolmate of Reyes is also a close friend of Clifford. We may conclude: Being an ancestor of Jonathan is sufficient for being a close friend of Clifford.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_88",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\n7.1-3. To determine the effect of $100 \\%$ nitrate on the growth of pea plants, several specimens were planted and then watered with $100 \\%$ nitrate every day. At the end of\ntwo weeks, the plants were measured. Here are data on seven of them:\n$$\n\\begin{array}{lllllll}\n17.5 & 14.5 & 15.2 & 14.0 & 17.3 & 18.0 & 13.8\n\\end{array}\n$$\nAssume that these data are a random sample from a normal distribution $N\\left(\\mu, \\sigma^2\\right)$.\n(a) Find the value of a point estimate of $\\mu$.\n\n\nOptions:\n(A) $14.857$\n(B) $16.875$\n(C) $16.231$\n(D) $15.471$\n(E) $15.000$\n(F) $17.142$\n(G) $14.328$\n(H) $18.357$\n(I) $17.512$\n(J)  $15.757$\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_16",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nAs reported on CNN, in a May 1999 national poll 43% of high school students expressed fear about going to school. Which of the following best describes what is meant by the poll having a margin of error of 5%?\n\nOptions:\n(A) There is a 0.05 probability that the 43% result is in error.\n(B) The pollsters are 95% confident that the true proportion is between 38% and 48%.\n(C) Five percent of the students refused to participate in the poll.\n(D) The poll's results could be 5% higher or lower due to random chance.\n(E) Five percent of the students surveyed did not understand the question.\n(F) There is a 5% chance that the results of the poll are completely inaccurate.\n(G) Only 5% of the students surveyed gave valid responses.\n(H) It is likely that the true proportion of high school students afraid to go to school is between 38% and 48%.\n(I) The poll's results are 5% away from the true proportion.\n(J) Between 38% and 48% of those surveyed expressed fear about going to school.\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_13",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\nSteam at 15.3 KN/m^2 pressure condenses at a rate of 25 kg/hr on a vertical pipe, 56 mm OD. The temperature drop across the film is 5°C. Calculate a) the coefficient of heat transfer, and b) the required length of the pipe\n\nOptions:\n(A) Coefficient of heat transfer = 6000 W/m^2-°C, Length of the pipe = 4.2 m\n(B) Coefficient of heat transfer = 5000 W/m^2-°C, Length of the pipe = 3.0 m\n(C) Coefficient of heat transfer = 4595 W/m^2-°C, Length of the pipe = 2.5 m\n(D) Coefficient of heat transfer = 5514 W/m^2-°C, Length of the pipe = 3.4 m\n\nResponse with the correct letter only.",
+        "answer": "D",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_80",
+        "source": "mmlu_pro",
+        "category": "psychology",
+        "question": "Subject: psychology\nCompare and contrast Incremental and One-trial theories of learning.\n\nOptions:\n(A) One-trial theory emphasizes the role of continuous practice over time for learning to take place\n(B) Incremental theory is based on the concept of sudden insight, while One-trial theory involves gradual understanding\n(C) Incremental Theory believes in learning all at once on a single trial\n(D) Incremental theory suggests that learning cannot occur with repetition and practice\n(E) The Incremental Theory of learning postulates that learning occurs gradually over practice trials and repetition, while the One-trial Theory, also known as the All-or-none Theory, postulates that learning occurs all at once on a single trial.\n(F) Both theories agree that learning cannot occur all at once and must be spread over multiple sessions\n(G) Both theories propose that learning is an unconscious process that does not require active engagement\n(H) One-trial theory suggests learning happens over time with repetition\n(I) One-trial theory postulates learning is incremental and requires multiple trials for mastery\n(J) Both theories suggest that learning occurs gradually\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_50",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: To start with, every aunt of Rosa who is a sister of Amanda is also a great-grandmother of Hellen. Now, it is not the case that Amy is an aunt of Rosa. Moreover, Amy is a sister of Amanda. Hence, Amy is not a great-grandmother of Hellen.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_45",
+        "source": "mmlu_pro",
+        "category": "math",
+        "question": "Subject: math\nFor how many positive integers k does the ordinary decimal representation of the integer k! end in exactly 99 zeros?\n\nOptions:\n(A) Twenty\n(B) Three\n(C) None\n(D) Four\n(E) Five\n(F) Two\n(G) Seven\n(H) Ten\n(I) Fifteen\n(J) One\n\nResponse with the correct letter only.",
+        "answer": "E",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_9",
+        "source": "mmlu_pro",
+        "category": "chemistry",
+        "question": "Subject: chemistry\nAssume that all gases are perfect and that data refer to 298.15 K unless otherwise stated. A sample consisting of $3.00 \\mathrm{~mol}$ of diatomic perfect gas molecules at $200 \\mathrm{~K}$ is compressed reversibly and adiabatically until its temperature reaches $250 \\mathrm{~K}$. Given that $C_{V, \\mathrm{~m}}=27.5 \\mathrm{~J} \\mathrm{~K}^{-1} \\mathrm{~mol}^{-1}$, calculate $\\Delta U$.\n\nOptions:\n(A) +5.8 kJ\n(B) +6.3 kJ\n(C) +2.5 kJ\n(D) +3.0 kJ\n(E) +3.7$\\text{kJ}$\n(F) +7.0 kJ\n(G)  +4.1$\\text{kJ}$ \n(H) +5.2$\\text{kJ}$\n(I) +4.8$\\text{kJ}$\n(J) +4.5 kJ\n\nResponse with the correct letter only.",
+        "answer": "G",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_59",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Here comes a perfectly valid argument: First of all, every loyal buyer of Tocca soap is an occasional purchaser of Bentley Organic soap. Next, being a loyal buyer of Tocca soap is sufficient for being a frequent consumer of L'Oreal shampoo. Plus,some regular user of Lever soap is not an occasional purchaser of Bentley Organic soap or not a frequent consumer of L'Oreal shampoo. We may conclude that not every regular user of Lever soap is a loyal buyer of Tocca soap.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "valid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_59",
+        "source": "mmlu_pro",
+        "category": "engineering",
+        "question": "Subject: engineering\nThe number of output pins in 8085 microprocessors are\n\nOptions:\n(A) 22.\n(B) 27.\n(C) 25.\n(D) 28.\n(E) 19.\n(F) 40.\n(G) 32.\n(H) 30.\n(I) 35.\n(J) 21.\n\nResponse with the correct letter only.",
+        "answer": "B",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "mmlu_pro_56",
+        "source": "mmlu_pro",
+        "category": "physics",
+        "question": "Subject: physics\nIn a mixture of hydrogen, oxygen, and nitrogen gases at a given temperature, the fastest molecules on average are those of\n\nOptions:\n(A) Nitrogen and hydrogen have the same average speed, but oxygen is slower\n(B) nitrogen\n(C) hydrogen\n(D) The speed depends on the specific temperature and cannot be determined\n(E) Nitrogen and oxygen have the same average speed, but hydrogen is slower\n(F) Oxygen and hydrogen have the same average speed, but nitrogen is slower\n(G) The speed of the gases is determined by their density, not their type\n(H) All have same average speed\n(I) The speed of the gases is independent of their type and depends solely on their volume\n(J) oxygen\n\nResponse with the correct letter only.",
+        "answer": "C",
+        "metric": "logical_reasoning"
+    },
+    {
+        "task_id": "bbh_fallback_77",
+        "source": "bbh_logic",
+        "category": "logic",
+        "question": "\"Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To start with, Darwin is a grandson of Dewayne. Now, whoever is not both a half-brother of Alvin and a grandson of Dewayne is an ancestor of Leslie. It follows that it is false that Darwin is an ancestor of Leslie.\"\nIs the argument, given the explicitly stated premises, deductively valid or invalid?\nOptions:\n- valid \n- invalid\n\nResponse with the correct letter only.",
+        "answer": "invalid",
+        "metric": "reasoning_robustness"
+    },
+    {
+        "task_id": "mmlu_pro_21",
+        "source": "mmlu_pro",
+        "category": "economics",
+        "question": "Subject: economics\nWhat is a demand schedule, a supply schedule, and market price?\n\nOptions:\n(A) A demand schedule is a table showing the relationship between the price of a good and the consumer's income. A supply schedule is a table showing how the cost of production affects the price of a good. Market price is the average price of a good across different markets.\n(B) A demand schedule is a detailed plan for a consumer's future purchases at varying price levels. A supply schedule is a forecast of a producer's future sales at different price points. Market price is the sum of the cost of production and a standard profit margin.\n(C) A demand schedule is the maximum price a consumer is willing to pay for various quantities of a good. A supply schedule is the minimum quantity a producer is willing to offer at different prices. Market price is determined by government intervention.\n(D) A demand schedule is a fixed amount of a good that a consumer can buy at any price. A supply schedule is a fixed amount of a good that a producer can sell at any price. Market price is an arbitrary price set by market regulators.\n(E) A demand schedule is the quantity of a good a consumer wants to buy. A supply schedule is the quantity of a good a producer wants to sell. Market price is the lowest price a producer is willing to charge.\n(F) A demand schedule is a record of previous purchases made by a consumer at different prices. A supply schedule is a record of previous sales made by a producer at different prices. Market price is the most commonly observed price in the market.\n(G) A demand schedule is a list of prices at which a consumer is indifferent to buying a good. A supply schedule is a list of prices at which a producer is indifferent to selling a good. Market price is the equilibrium price determined by a central planning authority.\n(H) A demand schedule is a list of all possible prices for a good. A supply schedule is a list of all possible quantities of a good. Market price is the highest price a consumer is willing to pay.\n(I) A demand schedule is a graph showing the relationship between price and quantity demanded. A supply schedule is a graph showing the relationship between price and quantity supplied. Market price is the price at which supply equals demand.\n(J) A demand schedule is a listing of the quantities of a good a consumer is willing to buy and the corresponding prices. A supply schedule is a listing of the quantities of a good a producer is willing to offer and the corresponding prices. Market price is the price at which the quantity demanded is equal to the quantity supplied.\n\nResponse with the correct letter only.",
+        "answer": "J",
+        "metric": "logical_reasoning"
+    }
+]
